@@ -1,5 +1,5 @@
 {
-  "updated_at": null,
+  "updated_at": "2026-12-19T11:31:02+00:00",
   "source": "Yahoo Finance Chart API (unofficial)",
   "range": "latest 3 months",
   "symbols": [
@@ -14,5 +14,466 @@
     "PFF",
     "SCHD"
   ],
-  "dividends": []
+  "dividends": [
+    {
+      "symbol": "PFF",
+      "date": "2026-12-18",
+      "amount_usd": 0.167
+    },
+    {
+      "symbol": "YQQQ",
+      "date": "2026-12-10",
+      "amount_usd": 0.057
+    },
+    {
+      "symbol": "USOY",
+      "date": "2026-12-10",
+      "amount_usd": 0.049
+    },
+    {
+      "symbol": "QDTE",
+      "date": "2026-12-10",
+      "amount_usd": 0.123
+    },
+    {
+      "symbol": "NVDY",
+      "date": "2026-12-10",
+      "amount_usd": 0.077
+    },
+    {
+      "symbol": "IWMY",
+      "date": "2026-12-10",
+      "amount_usd": 0.09
+    },
+    {
+      "symbol": "GOOY",
+      "date": "2026-12-10",
+      "amount_usd": 0.056
+    },
+    {
+      "symbol": "YMAX",
+      "date": "2026-12-09",
+      "amount_usd": 0.05
+    },
+    {
+      "symbol": "SCHD",
+      "date": "2026-12-09",
+      "amount_usd": 0.28
+    },
+    {
+      "symbol": "YQQQ",
+      "date": "2026-12-03",
+      "amount_usd": 0.056
+    },
+    {
+      "symbol": "USOY",
+      "date": "2026-12-03",
+      "amount_usd": 0.057
+    },
+    {
+      "symbol": "QDTE",
+      "date": "2026-12-03",
+      "amount_usd": 0.116
+    },
+    {
+      "symbol": "NVDY",
+      "date": "2026-12-03",
+      "amount_usd": 0.081
+    },
+    {
+      "symbol": "IWMY",
+      "date": "2026-12-03",
+      "amount_usd": 0.092
+    },
+    {
+      "symbol": "GOOY",
+      "date": "2026-12-03",
+      "amount_usd": 0.058
+    },
+    {
+      "symbol": "YMAX",
+      "date": "2026-12-02",
+      "amount_usd": 0.049
+    },
+    {
+      "symbol": "PFF",
+      "date": "2026-12-01",
+      "amount_usd": 0.187
+    },
+    {
+      "symbol": "YQQQ",
+      "date": "2026-11-27",
+      "amount_usd": 0.086
+    },
+    {
+      "symbol": "USOY",
+      "date": "2026-11-27",
+      "amount_usd": 0.055
+    },
+    {
+      "symbol": "NVDY",
+      "date": "2026-11-27",
+      "amount_usd": 0.066
+    },
+    {
+      "symbol": "IWMY",
+      "date": "2026-11-27",
+      "amount_usd": 0.09
+    },
+    {
+      "symbol": "GOOY",
+      "date": "2026-11-27",
+      "amount_usd": 0.065
+    },
+    {
+      "symbol": "YMAX",
+      "date": "2026-11-25",
+      "amount_usd": 0.048
+    },
+    {
+      "symbol": "QDTE",
+      "date": "2026-11-25",
+      "amount_usd": 0.127
+    },
+    {
+      "symbol": "YQQQ",
+      "date": "2026-11-19",
+      "amount_usd": 0.043
+    },
+    {
+      "symbol": "USOY",
+      "date": "2026-11-19",
+      "amount_usd": 0.057
+    },
+    {
+      "symbol": "QDTE",
+      "date": "2026-11-19",
+      "amount_usd": 0.124
+    },
+    {
+      "symbol": "NVDY",
+      "date": "2026-11-19",
+      "amount_usd": 0.059
+    },
+    {
+      "symbol": "IWMY",
+      "date": "2026-11-19",
+      "amount_usd": 0.091
+    },
+    {
+      "symbol": "GOOY",
+      "date": "2026-11-19",
+      "amount_usd": 0.056
+    },
+    {
+      "symbol": "YMAX",
+      "date": "2026-11-18",
+      "amount_usd": 0.039
+    },
+    {
+      "symbol": "YQQQ",
+      "date": "2026-11-12",
+      "amount_usd": 0.073
+    },
+    {
+      "symbol": "YMAX",
+      "date": "2026-11-12",
+      "amount_usd": 0.027
+    },
+    {
+      "symbol": "QDTE",
+      "date": "2026-11-12",
+      "amount_usd": 0.125
+    },
+    {
+      "symbol": "NVDY",
+      "date": "2026-11-12",
+      "amount_usd": 0.054
+    },
+    {
+      "symbol": "GOOY",
+      "date": "2026-11-12",
+      "amount_usd": 0.068
+    },
+    {
+      "symbol": "YMAX",
+      "date": "2026-11-10",
+      "amount_usd": 0.027
+    },
+    {
+      "symbol": "USOY",
+      "date": "2026-11-10",
+      "amount_usd": 0.06
+    },
+    {
+      "symbol": "IWMY",
+      "date": "2026-11-10",
+      "amount_usd": 0.093
+    },
+    {
+      "symbol": "YQQQ",
+      "date": "2026-11-05",
+      "amount_usd": 0.058
+    },
+    {
+      "symbol": "USOY",
+      "date": "2026-11-05",
+      "amount_usd": 0.064
+    },
+    {
+      "symbol": "QDTE",
+      "date": "2026-11-05",
+      "amount_usd": 0.158
+    },
+    {
+      "symbol": "NVDY",
+      "date": "2026-11-05",
+      "amount_usd": 0.067
+    },
+    {
+      "symbol": "IWMY",
+      "date": "2026-11-05",
+      "amount_usd": 0.096
+    },
+    {
+      "symbol": "GOOY",
+      "date": "2026-11-05",
+      "amount_usd": 0.056
+    },
+    {
+      "symbol": "YMAX",
+      "date": "2026-11-04",
+      "amount_usd": 0.053
+    },
+    {
+      "symbol": "PFF",
+      "date": "2026-11-02",
+      "amount_usd": 0.176
+    },
+    {
+      "symbol": "YQQQ",
+      "date": "2026-10-29",
+      "amount_usd": 0.043
+    },
+    {
+      "symbol": "USOY",
+      "date": "2026-10-29",
+      "amount_usd": 0.067
+    },
+    {
+      "symbol": "QDTE",
+      "date": "2026-10-29",
+      "amount_usd": 0.146
+    },
+    {
+      "symbol": "NVDY",
+      "date": "2026-10-29",
+      "amount_usd": 0.069
+    },
+    {
+      "symbol": "IWMY",
+      "date": "2026-10-29",
+      "amount_usd": 0.097
+    },
+    {
+      "symbol": "GOOY",
+      "date": "2026-10-29",
+      "amount_usd": 0.056
+    },
+    {
+      "symbol": "YMAX",
+      "date": "2026-10-28",
+      "amount_usd": 0.055
+    },
+    {
+      "symbol": "YQQQ",
+      "date": "2026-10-22",
+      "amount_usd": 0.031
+    },
+    {
+      "symbol": "USOY",
+      "date": "2026-10-22",
+      "amount_usd": 0.066
+    },
+    {
+      "symbol": "QDTE",
+      "date": "2026-10-22",
+      "amount_usd": 0.113
+    },
+    {
+      "symbol": "NVDY",
+      "date": "2026-10-22",
+      "amount_usd": 0.057
+    },
+    {
+      "symbol": "IWMY",
+      "date": "2026-10-22",
+      "amount_usd": 0.096
+    },
+    {
+      "symbol": "GOOY",
+      "date": "2026-10-22",
+      "amount_usd": 0.057
+    },
+    {
+      "symbol": "YMAX",
+      "date": "2026-10-21",
+      "amount_usd": 0.056
+    },
+    {
+      "symbol": "TBB",
+      "date": "2026-10-16",
+      "amount_usd": 0.334
+    },
+    {
+      "symbol": "YQQQ",
+      "date": "2026-10-15",
+      "amount_usd": 0.035
+    },
+    {
+      "symbol": "USOY",
+      "date": "2026-10-15",
+      "amount_usd": 0.065
+    },
+    {
+      "symbol": "QDTE",
+      "date": "2026-10-15",
+      "amount_usd": 0.129
+    },
+    {
+      "symbol": "NVDY",
+      "date": "2026-10-15",
+      "amount_usd": 0.08
+    },
+    {
+      "symbol": "IWMY",
+      "date": "2026-10-15",
+      "amount_usd": 0.097
+    },
+    {
+      "symbol": "GOOY",
+      "date": "2026-10-15",
+      "amount_usd": 0.071
+    },
+    {
+      "symbol": "YMAX",
+      "date": "2026-10-14",
+      "amount_usd": 0.059
+    },
+    {
+      "symbol": "YQQQ",
+      "date": "2026-10-08",
+      "amount_usd": 0.034
+    },
+    {
+      "symbol": "USOY",
+      "date": "2026-10-08",
+      "amount_usd": 0.063
+    },
+    {
+      "symbol": "QDTE",
+      "date": "2026-10-08",
+      "amount_usd": 0.113
+    },
+    {
+      "symbol": "NVDY",
+      "date": "2026-10-08",
+      "amount_usd": 0.076
+    },
+    {
+      "symbol": "IWMY",
+      "date": "2026-10-08",
+      "amount_usd": 0.099
+    },
+    {
+      "symbol": "GOOY",
+      "date": "2026-10-08",
+      "amount_usd": 0.059
+    },
+    {
+      "symbol": "YMAX",
+      "date": "2026-10-07",
+      "amount_usd": 0.06
+    },
+    {
+      "symbol": "YQQQ",
+      "date": "2026-10-01",
+      "amount_usd": 0.034
+    },
+    {
+      "symbol": "USOY",
+      "date": "2026-10-01",
+      "amount_usd": 0.063
+    },
+    {
+      "symbol": "QDTE",
+      "date": "2026-10-01",
+      "amount_usd": 0.111
+    },
+    {
+      "symbol": "PFF",
+      "date": "2026-10-01",
+      "amount_usd": 0.159
+    },
+    {
+      "symbol": "NVDY",
+      "date": "2026-10-01",
+      "amount_usd": 0.076
+    },
+    {
+      "symbol": "IWMY",
+      "date": "2026-10-01",
+      "amount_usd": 0.099
+    },
+    {
+      "symbol": "GOOY",
+      "date": "2026-10-01",
+      "amount_usd": 0.058
+    },
+    {
+      "symbol": "YMAX",
+      "date": "2026-09-30",
+      "amount_usd": 0.06
+    },
+    {
+      "symbol": "YQQQ",
+      "date": "2026-09-24",
+      "amount_usd": 0.037
+    },
+    {
+      "symbol": "USOY",
+      "date": "2026-09-24",
+      "amount_usd": 0.063
+    },
+    {
+      "symbol": "QDTE",
+      "date": "2026-09-24",
+      "amount_usd": 0.11
+    },
+    {
+      "symbol": "NVDY",
+      "date": "2026-09-24",
+      "amount_usd": 0.1
+    },
+    {
+      "symbol": "IWMY",
+      "date": "2026-09-24",
+      "amount_usd": 0.102
+    },
+    {
+      "symbol": "GOOY",
+      "date": "2026-09-24",
+      "amount_usd": 0.061
+    },
+    {
+      "symbol": "YMAX",
+      "date": "2026-09-23",
+      "amount_usd": 0.06
+    },
+    {
+      "symbol": "SCHD",
+      "date": "2026-09-23",
+      "amount_usd": 0.267
+    }
+  ]
 }
