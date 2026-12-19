@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090e1b">
+  <link rel="icon" href="data:,">
+  <title>美股股利觀察站</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #090e1b;
+      --panel: #111a2b;
+      --panel-soft: #151f32;
+      --line: #253149;
+      --muted: #8290a8;
+      --text: #edf2fb;
+      --green: #64d9a1;
+      --blue: #79aaff;
+      --amber: #f1c979;
+      --red: #fb8e9b;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      background:
+        radial-gradient(ellipse at 12% -20%, #1b2b4d 0, transparent 38%),
+        var(--bg);
+      color: var(--text);
+      font: 15px/1.5 "Segoe UI", "Microsoft JhengHei", sans-serif;
+    }
+
+    button, input { font: inherit; }
+    button { color: inherit; }
+
+    .shell { max-width: 1440px; margin: 0 auto; padding: 34px 28px 56px; }
+    .topbar { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; margin-bottom: 27px; }
+    .eyebrow { color: var(--blue); font-size: 12px; font-weight: 700; letter-spacing: .14em; }
+    h1 { margin: 5px 0 4px; font-size: clamp(25px, 4vw, 35px); letter-spacing: -.03em; }
+    .subtitle { margin: 0; color: var(--muted); }
+    .clock { text-align: right; color: var(--muted); font-size: 13px; white-space: nowrap; }
+    .clock strong { display: block; color: var(--text); font-size: 16px; }
+
+    .notice {
+      display: flex; align-items: flex-start; gap: 12px;
+      margin: 0 0 20px; padding: 14px 16px;
+      border: 1px solid #695532; border-radius: 12px;
+      background: #282216; color: #f0d7a1;
+    }
+    .notice .icon { flex: 0 0 auto; font-size: 18px; }
+    .notice strong { display: block; margin-bottom: 2px; color: #ffe3a3; }
+    .notice p { margin: 0; font-size: 13px; }
+
+    .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 20px; }
+    .stat, .panel { border: 1px solid var(--line); border-radius: 14px; background: linear-gradient(145deg, #141e30, #101827); }
+    .stat { min-height: 104px; padding: 17px 19px; }
+    .stat-label { color: var(--muted); font-size: 13px; }
+    .stat-value { margin-top: 5px; font-size: 25px; font-weight: 700; letter-spacing: -.02em; }
+    .stat-note { margin-top: 2px; color: var(--muted); font-size: 12px; }
+
+    .panel { overflow: hidden; }
+    .panel-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 21px; border-bottom: 1px solid var(--line); }
+    .panel-head h2 { margin: 0; font-size: 18px; }
+    .panel-head p { margin: 3px 0 0; color: var(--muted); font-size: 12px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 9px; }
+    .button {
+      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      min-height: 38px; padding: 8px 13px; border: 1px solid #34435d;
+      border-radius: 9px; background: #1a263b; color: var(--text);
+      cursor: pointer; transition: background .15s, border-color .15s;
+    }
+    .button:hover { border-color: #6386c1; background: #22324d; }
+    .button.primary { border-color: #477be1; background: #3267cb; color: white; }
+    .button.primary:hover { background: #3e76df; }
+    .button.subtle { min-height: 32px; padding: 5px 9px; font-size: 12px; }
+    .button.danger { color: #ffb1b8; }
+
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; text-align: left; }
+    th { padding: 12px 17px; color: var(--muted); font-size: 11px; font-weight: 600; letter-spacing: .04em; white-space: nowrap; }
+    td { padding: 14px 17px; border-top: 1px solid #202b40; vertical-align: middle; white-space: nowrap; }
+    tbody tr:hover { background: #ffffff08; }
+    .ticker { font-size: 15px; font-weight: 750; letter-spacing: .04em; }
+    .ticker-note { margin-top: 2px; color: var(--muted); font-size: 11px; }
+    .amount { font-variant-numeric: tabular-nums; font-weight: 650; }
+    .muted { color: var(--muted); }
+    .pill { display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px; border-radius: 99px; background: #242d40; color: #bdc7d8; font-size: 11px; }
+    .pill::before { width: 6px; height: 6px; border-radius: 50%; background: #8390a3; content: ""; }
+    .pill.has-data { background: #153528; color: #9de7bf; }
+    .pill.has-data::before { background: var(--green); }
+    .row-actions { display: flex; gap: 7px; }
+    .empty { padding: 28px 18px; color: var(--muted); text-align: center; }
+
+    .footer { display: flex; justify-content: space-between; gap: 14px; margin-top: 15px; color: var(--muted); font-size: 12px; }
+    .sources { display: flex; flex-wrap: wrap; gap: 11px; }
+    a { color: #9cbcff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    dialog { width: min(440px, calc(100% - 28px)); padding: 0; border: 1px solid #34435d; border-radius: 15px; background: #111a2b; color: var(--text); box-shadow: 0 25px 80px #000b; }
+    dialog::backdrop { background: #050914bb; backdrop-filter: blur(3px); }
+    .dialog-head { display: flex; justify-content: space-between; align-items: center; padding: 18px 20px; border-bottom: 1px solid var(--line); }
+    .dialog-head h2 { margin: 0; font-size: 17px; }
+    .dialog-body { display: grid; gap: 14px; padding: 19px 20px 20px; }
+    label { display: grid; gap: 6px; color: #cbd4e2; font-size: 13px; }
+    input { width: 100%; min-height: 40px; padding: 8px 10px; border: 1px solid #34435d; border-radius: 8px; outline: none; background: #0c1422; color: var(--text); }
+    input:focus { border-color: #6b97ed; box-shadow: 0 0 0 3px #477be133; }
+    .form-actions { display: flex; justify-content: flex-end; gap: 9px; margin-top: 2px; }
+    .help { margin: -4px 0 0; color: var(--muted); font-size: 12px; }
+
+    @media (max-width: 760px) {
+      .shell { padding: 23px 15px 40px; }
+      .topbar { align-items: flex-start; }
+      .clock { font-size: 11px; }
+      .clock strong { font-size: 14px; }
+      .stats { grid-template-columns: 1fr; gap: 9px; }
+      .stat { min-height: auto; padding: 13px 15px; }
+      .stat-value { display: inline-block; margin-right: 7px; font-size: 21px; }
+      .stat-note { display: inline; }
+      .panel-head { align-items: flex-start; flex-direction: column; padding: 17px 15px; }
+      th, td { padding-right: 13px; padding-left: 13px; }
+      .footer { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">DIVIDEND WATCH · US SECURITIES</div>
+        <h1>美股股利觀察站</h1>
+        <p class="subtitle">只整理公開資料，不提供買賣建議。</p>
+      </div>
+      <div class="clock">
+        <strong id="local-time">--:--</strong>
+        台灣時間 · 預定更新週二、週三、週五 22:00
+      </div>
+    </header>
+
+    <aside class="notice" role="status">
+      <span class="icon" aria-hidden="true">ⓘ</span>
+      <div>
+        <strong id="sync-notice-title">資料來源與更新方式</strong>
+        <p id="sync-notice-text">排程由 GitHub Actions 執行，週二、週三、週五台灣時間 22:00 更新。使用 Yahoo Finance 公開 API（非官方）；GitHub 排程可能延遲。</p>
+      </div>
+    </aside>
+
+    <section class="stats" aria-label="清單摘要">
+      <article class="stat">
+        <div class="stat-label">自選標的</div>
+        <div class="stat-value" id="stat-symbols">0</div>
+        <div class="stat-note">支美股標的</div>
+      </article>
+      <article class="stat">
+        <div class="stat-label">近三個月配息紀錄</div>
+        <div class="stat-value" id="stat-records">0</div>
+        <div class="stat-note">筆 · 每筆以每股金額記錄</div>
+      </article>
+      <article class="stat">
+        <div class="stat-label">資料狀態</div>
+        <div class="stat-value" id="stat-data-status" style="font-size:19px">讀取中</div>
+        <div class="stat-note" id="stat-data-updated">等待雲端資料</div>
+      </article>
+    </section>
+
+    <section class="panel" aria-labelledby="watchlist-title">
+      <div class="panel-head">
+        <div>
+          <h2 id="watchlist-title">我的自選股</h2>
+          <p>僅顯示最近三個月的配息資料。手動新增／移除只影響目前瀏覽器；自動更新清單請編輯 data/watchlist.json。</p>
+        </div>
+        <div class="actions">
+          <button class="button" id="refresh-button" type="button">↻ 重新載入</button>
+          <button class="button" id="add-record-button" type="button">＋ 記錄配息</button>
+          <button class="button primary" id="add-symbol-button" type="button">＋ 新增股票</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">代號</th>
+              <th scope="col">近三個月配息次數</th>
+              <th scope="col">近三個月每股合計</th>
+              <th scope="col">最近配息日</th>
+              <th scope="col">參考網站</th>
+              <th scope="col">資料狀態</th>
+              <th scope="col">管理</th>
+            </tr>
+          </thead>
+          <tbody id="watchlist"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="footer">
+      <span id="updated-label">資料載入中…</span>
+      <nav class="sources" aria-label="參考資料來源">
+        <span>資料來源：Yahoo Finance Chart API（非官方） · 參考網站依標的列示</span>
+      </nav>
+    </div>
+  </main>
+
+  <dialog id="symbol-dialog">
+    <form class="dialog-body" id="symbol-form">
+      <div class="dialog-head" style="margin:-19px -20px 1px">
+        <h2>新增自選股票</h2>
+        <button class="button subtle" type="button" data-close aria-label="關閉">✕</button>
+      </div>
+      <label>美股代號
+        <input id="symbol-input" name="symbol" maxlength="12" placeholder="例如：SCHD" autocomplete="off" required>
+      </label>
+      <p class="help">代號會以大寫儲存在目前瀏覽器。要讓雲端排程也抓取此代號，請另外加入 repo 的 data/watchlist.json。</p>
+      <div class="form-actions">
+        <button class="button" type="button" data-close>取消</button>
+        <button class="button primary" type="submit">加入清單</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="dividend-dialog">
+    <form class="dialog-body" id="dividend-form">
+      <div class="dialog-head" style="margin:-19px -20px 1px">
+        <h2>新增配息紀錄</h2>
+        <button class="button subtle" type="button" data-close aria-label="關閉">✕</button>
+      </div>
+      <label>股票代號
+        <input id="dividend-symbol" name="symbol" list="symbol-options" placeholder="例如：SCHD" autocomplete="off" required>
+        <datalist id="symbol-options"></datalist>
+      </label>
+      <label>配息日
+        <input id="dividend-date" name="date" type="date" required>
+      </label>
+      <label>每股配息（美元）
+        <input name="amount" type="number" min="0.0001" step="0.0001" placeholder="例如：0.2500" required>
+      </label>
+      <p class="help">只接受最近三個月內的日期；手動紀錄只儲存在目前瀏覽器，不會覆蓋雲端資料。</p>
+      <div class="form-actions">
+        <button class="button" type="button" data-close>取消</button>
+        <button class="button primary" type="submit">儲存紀錄</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script>
+    (() => {
+      "use strict";
+
+      const STORAGE_KEY = "dividend-watch-v2";
+      const DEFAULT_SYMBOLS = ["GOOY", "NVDY", "YQQQ", "USOY", "QDTE", "YMAX", "IWMY", "TBB", "PFF", "SCHD"];
+      const REFERENCE_SOURCES = {
+        GOOY: ["YieldMax", "https://yieldmaxetfs.com/our-etfs/gooy/"],
+        NVDY: ["YieldMax", "https://yieldmaxetfs.com/our-etfs/nvdy/"],
+        YQQQ: ["Defiance", "https://www.defianceetfs.com/"],
+        USOY: ["YieldMax", "https://yieldmaxetfs.com/our-etfs/usoy/"],
+        QDTE: ["Roundhill", "https://www.roundhillinvestments.com/etf/qdte/"],
+        YMAX: ["YieldMax", "https://yieldmaxetfs.com/our-etfs/ymax/"],
+        IWMY: ["YieldMax", "https://yieldmaxetfs.com/our-etfs/iwmy/"],
+        TBB: ["富途牛牛", "https://www.futunn.com/stock/TBB-US"],
+        PFF: ["iShares", "https://www.ishares.com/us/products/239826/ishares-preferred-and-income-securities-etf"],
+        SCHD: ["Schwab", "https://www.schwabassetmanagement.com/products/schd"]
+      };
+      const cutoffDate = () => {
+        const date = new Date();
+        date.setMonth(date.getMonth() - 3);
+        return date;
+      };
+
+      function loadState() {
+        try {
+          const stored = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
+          if (stored && typeof stored === "object") {
+            const manualRecords = Array.isArray(stored.dividends) ? stored.dividends.filter(item =>
+              item && typeof item.symbol === "string" && /^\d{4}-\d{2}-\d{2}$/.test(item.date) &&
+              Number.isFinite(Number(item.amount)) && new Date(item.date + "T00:00:00") >= cutoffDate()
+            ) : [];
+            if (Array.isArray(stored.symbols)) {
+              return {
+                addedSymbols: stored.symbols.filter(value => typeof value === "string" && !DEFAULT_SYMBOLS.includes(value.toUpperCase())).map(value => value.toUpperCase()),
+                removedSymbols: DEFAULT_SYMBOLS.filter(symbol => !stored.symbols.map(value => String(value).toUpperCase()).includes(symbol)),
+                dividends: manualRecords
+              };
+            }
+            return {
+              addedSymbols: Array.isArray(stored.addedSymbols) ? stored.addedSymbols.filter(value => typeof value === "string").map(value => value.toUpperCase()) : [],
+              removedSymbols: Array.isArray(stored.removedSymbols) ? stored.removedSymbols.filter(value => typeof value === "string").map(value => value.toUpperCase()) : [],
+              dividends: manualRecords
+            };
+          }
+        } catch (error) {
+          console.error("無法讀取本機自選資料：", error);
+          alert("讀取本機資料失敗，請檢查瀏覽器儲存空間設定。");
+        }
+        return { addedSymbols: [], removedSymbols: [], dividends: [] };
+      }
+
+      let state = loadState();
+      let cloudSymbols = [...DEFAULT_SYMBOLS];
+      let cloudDividends = [];
+      let cloudUpdatedAt = null;
+      const watchlist = document.getElementById("watchlist");
+
+      function currentSymbols() {
+        return [...new Set([...cloudSymbols, ...state.addedSymbols])]
+          .filter(symbol => !state.removedSymbols.includes(symbol));
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (error) {
+          console.error("無法儲存本機自選資料：", error);
+          alert("儲存失敗，請檢查瀏覽器儲存空間是否已滿。");
+        }
+      }
+
+      function formatMoney(value) {
+        return new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 4, maximumFractionDigits: 6 }).format(value);
+      }
+
+      function recentItems() {
+        const threeMonthsAgo = cutoffDate();
+        const cloudItems = cloudDividends
+          .filter(item => item && /^\d{4}-\d{2}-\d{2}$/.test(item.date) && new Date(item.date + "T00:00:00") >= threeMonthsAgo)
+          .map(item => ({ symbol: item.symbol, date: item.date, amount: Number(item.amount_usd), source: "雲端" }));
+        const manualItems = state.dividends
+          .filter(item => new Date(item.date + "T00:00:00") >= threeMonthsAgo)
+          .map(item => ({ ...item, source: "手動" }));
+        const unique = new Map();
+        for (const item of [...cloudItems, ...manualItems]) {
+          if (!Number.isFinite(item.amount) || item.amount <= 0) continue;
+          const key = `${item.symbol}|${item.date}|${item.amount}`;
+          if (!unique.has(key)) unique.set(key, item);
+        }
+        return [...unique.values()];
+      }
+
+      function setSyncStatus(title, description, status) {
+        document.getElementById("sync-notice-title").textContent = title;
+        document.getElementById("sync-notice-text").textContent = description;
+        document.getElementById("stat-data-status").textContent = status;
+      }
+
+      function render() {
+        const symbols = currentSymbols();
+        const recentDividends = recentItems();
+        document.getElementById("stat-symbols").textContent = symbols.length;
+        document.getElementById("stat-records").textContent = recentDividends.length;
+        document.getElementById("symbol-options").replaceChildren(
+          ...symbols.map(symbol => {
+            const option = document.createElement("option");
+            option.value = symbol;
+            return option;
+          })
+        );
+        watchlist.replaceChildren();
+
+        for (const symbol of symbols) {
+          const items = recentDividends.filter(item => item.symbol === symbol).sort((a, b) => b.date.localeCompare(a.date));
+          const total = items.reduce((sum, item) => sum + Number(item.amount), 0);
+          const row = document.createElement("tr");
+          const symbolCell = document.createElement("td");
+          const ticker = document.createElement("div");
+          ticker.className = "ticker";
+          ticker.textContent = symbol;
+          const tickerNote = document.createElement("div");
+          tickerNote.className = "ticker-note";
+          tickerNote.textContent = "美股標的";
+          symbolCell.append(ticker, tickerNote);
+          row.append(symbolCell);
+
+          const countCell = document.createElement("td");
+          countCell.className = "amount";
+          countCell.textContent = items.length ? `${items.length} 筆` : "—";
+          row.append(countCell);
+
+          const totalCell = document.createElement("td");
+          totalCell.className = "amount";
+          totalCell.textContent = items.length ? formatMoney(total) : "—";
+          row.append(totalCell);
+
+          const dateCell = document.createElement("td");
+          dateCell.textContent = items.length ? items[0].date : "—";
+          row.append(dateCell);
+
+          const sourceCell = document.createElement("td");
+          const [sourceName, sourceUrl] = REFERENCE_SOURCES[symbol] || ["富途牛牛", `https://www.futunn.com/stock/${symbol}-US`];
+          const sourceLink = document.createElement("a");
+          sourceLink.href = sourceUrl;
+          sourceLink.target = "_blank";
+          sourceLink.rel = "noopener noreferrer";
+          sourceLink.textContent = sourceName;
+          sourceCell.append(sourceLink);
+          row.append(sourceCell);
+
+          const statusCell = document.createElement("td");
+          const status = document.createElement("span");
+          status.className = `pill ${items.length ? "has-data" : ""}`;
+          const hasCloudData = cloudDividends.some(item => item.symbol === symbol);
+          status.textContent = hasCloudData ? "雲端資料" : (items.length ? "手動紀錄" : (cloudSymbols.includes(symbol) ? "尚無紀錄" : "未排入更新"));
+          statusCell.append(status);
+          row.append(statusCell);
+
+          const manageCell = document.createElement("td");
+          const actions = document.createElement("div");
+          actions.className = "row-actions";
+          const recordButton = document.createElement("button");
+          recordButton.className = "button subtle";
+          recordButton.type = "button";
+          recordButton.dataset.record = symbol;
+          recordButton.textContent = "記錄";
+          const removeButton = document.createElement("button");
+          removeButton.className = "button subtle danger";
+          removeButton.type = "button";
+          removeButton.dataset.remove = symbol;
+          removeButton.setAttribute("aria-label", `移除 ${symbol}`);
+          removeButton.textContent = "移除";
+          actions.append(recordButton, removeButton);
+          manageCell.append(actions);
+          row.append(manageCell);
+          watchlist.append(row);
+        }
+
+        if (symbols.length === 0) {
+          const row = document.createElement("tr");
+          row.innerHTML = '<td class="empty" colspan="7">清單目前沒有標的，按「新增股票」開始建立自選清單。</td>';
+          watchlist.append(row);
+        }
+
+        document.getElementById("stat-data-updated").textContent = cloudUpdatedAt
+          ? "更新時間 " + new Intl.DateTimeFormat("zh-TW", { dateStyle: "medium", timeStyle: "short", timeZone: "Asia/Taipei" }).format(new Date(cloudUpdatedAt))
+          : "尚未取得雲端更新資料";
+        document.getElementById("updated-label").textContent = cloudUpdatedAt
+          ? "雲端更新時間 " + new Intl.DateTimeFormat("zh-TW", { dateStyle: "medium", timeStyle: "short", timeZone: "Asia/Taipei" }).format(new Date(cloudUpdatedAt))
+          : "雲端配息資料尚未載入";
+      }
+
+      const symbolDialog = document.getElementById("symbol-dialog");
+      const dividendDialog = document.getElementById("dividend-dialog");
+      document.getElementById("refresh-button").addEventListener("click", () => loadCloudData(true));
+      document.getElementById("add-symbol-button").addEventListener("click", () => {
+        document.getElementById("symbol-form").reset();
+        symbolDialog.showModal();
+        document.getElementById("symbol-input").focus();
+      });
+      document.getElementById("add-record-button").addEventListener("click", () => {
+        document.getElementById("dividend-form").reset();
+        dividendDialog.showModal();
+      });
+      document.querySelectorAll("[data-close]").forEach(button => button.addEventListener("click", () => button.closest("dialog").close()));
+
+      document.getElementById("symbol-form").addEventListener("submit", event => {
+        event.preventDefault();
+        const input = document.getElementById("symbol-input");
+        const symbol = input.value.trim().toUpperCase();
+        if (!/^[A-Z][A-Z0-9.-]{0,11}$/.test(symbol)) {
+          alert("請輸入有效的美股代號（英文字母、數字、句點或連字號）。");
+          return;
+        }
+        if (currentSymbols().includes(symbol)) {
+          alert(symbol + " 已在自選清單中。");
+          return;
+        }
+        state.addedSymbols.push(symbol);
+        state.removedSymbols = state.removedSymbols.filter(item => item !== symbol);
+        saveState();
+        render();
+        symbolDialog.close();
+      });
+
+      document.getElementById("dividend-form").addEventListener("submit", event => {
+        event.preventDefault();
+        const formData = new FormData(event.currentTarget);
+        const symbol = String(formData.get("symbol")).trim().toUpperCase();
+        const date = String(formData.get("date"));
+        const amount = Number(formData.get("amount"));
+        if (!currentSymbols().includes(symbol)) {
+          alert("請先將 " + symbol + " 加入自選清單。");
+          return;
+        }
+        if (!date || new Date(date + "T00:00:00") < cutoffDate() || new Date(date + "T00:00:00") > new Date()) {
+          alert("配息日需在今天以前的最近三個月內。");
+          return;
+        }
+        if (!Number.isFinite(amount) || amount <= 0) {
+          alert("請輸入大於 0 的每股配息金額。");
+          return;
+        }
+        state.dividends.push({ symbol, date, amount });
+        saveState();
+        render();
+        dividendDialog.close();
+      });
+
+      watchlist.addEventListener("click", event => {
+        const recordButton = event.target.closest("[data-record]");
+        const removeButton = event.target.closest("[data-remove]");
+        if (recordButton) {
+          document.getElementById("dividend-form").reset();
+          document.getElementById("dividend-symbol").value = recordButton.dataset.record;
+          dividendDialog.showModal();
+          return;
+        }
+        if (removeButton) {
+          const symbol = removeButton.dataset.remove;
+          if (confirm("移除 " + symbol + " 及其本機配息紀錄？")) {
+            state.addedSymbols = state.addedSymbols.filter(item => item !== symbol);
+            if (cloudSymbols.includes(symbol)) state.removedSymbols.push(symbol);
+            state.dividends = state.dividends.filter(item => item.symbol !== symbol);
+            saveState();
+            render();
+          }
+        }
+      });
+
+      function updateClock() {
+        document.getElementById("local-time").textContent = new Intl.DateTimeFormat("zh-TW", {
+          timeZone: "Asia/Taipei", dateStyle: "medium", timeStyle: "short"
+        }).format(new Date());
+      }
+
+      async function loadCloudData(showSuccess = false) {
+        const refreshButton = document.getElementById("refresh-button");
+        refreshButton.disabled = true;
+        setSyncStatus("正在讀取雲端資料", "正在載入自選清單與最近三個月的配息紀錄。", "載入中");
+        try {
+          const [watchlistResponse, dividendsResponse] = await Promise.all([
+            fetch("data/watchlist.json", { cache: "no-store" }),
+            fetch("data/dividends.json", { cache: "no-store" })
+          ]);
+          if (!watchlistResponse.ok) throw new Error(`watchlist.json 回應 HTTP ${watchlistResponse.status}`);
+          if (!dividendsResponse.ok) throw new Error(`dividends.json 回應 HTTP ${dividendsResponse.status}`);
+          const [watchlistData, dividendsData] = await Promise.all([watchlistResponse.json(), dividendsResponse.json()]);
+          if (!Array.isArray(watchlistData.symbols) || !Array.isArray(dividendsData.dividends)) {
+            throw new Error("雲端資料格式不正確");
+          }
+          cloudSymbols = [...new Set(watchlistData.symbols.map(value => String(value).toUpperCase()))];
+          cloudDividends = dividendsData.dividends.filter(item =>
+            item && typeof item.symbol === "string" && /^\d{4}-\d{2}-\d{2}$/.test(item.date) && Number.isFinite(Number(item.amount_usd))
+          );
+          cloudUpdatedAt = typeof dividendsData.updated_at === "string" ? dividendsData.updated_at : null;
+          setSyncStatus(
+            "資料已載入 · Yahoo Finance（非官方來源）",
+            "雲端排程為週二、週三、週五台灣時間 22:00；GitHub Actions 可能延遲。每筆金額為每股美元配息。",
+            "已同步"
+          );
+          render();
+        } catch (error) {
+          console.error("無法載入雲端配息資料：", error);
+          setSyncStatus(
+            "雲端資料載入失敗",
+            `請以網站網址開啟（不能直接用 file://），並確認 data/watchlist.json 與 data/dividends.json 可讀取。錯誤：${error.message}`,
+            "載入失敗"
+          );
+          if (showSuccess) alert(`重新載入失敗：${error.message}`);
+        } finally {
+          refreshButton.disabled = false;
+        }
+      }
+
+      updateClock();
+      window.setInterval(updateClock, 60_000);
+      render();
+      loadCloudData();
+    })();
+  </script>
+</body>
+</html>
