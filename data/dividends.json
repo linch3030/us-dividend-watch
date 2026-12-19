@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-19T14:55:37+00:00",
+  "updated_at": "2026-12-19T15:28:49+00:00",
   "source": "Issuer dividend data where available; Yahoo Finance fallback and prices",
   "dividend_sources": {
-    "GOOY": "YieldMax official website",
-    "NVDY": "YieldMax official website",
-    "YQQQ": "YieldMax official website",
-    "USOY": "Defiance official website",
-    "QDTE": "Yahoo Finance Chart API (unofficial)",
-    "YMAX": "YieldMax official website",
-    "IWMY": "Defiance official website",
+    "GOOY": "Yahoo Finance Chart API (unofficial)",
+    "NVDY": "Yahoo Finance Chart API (unofficial)",
+    "YQQQ": "Yahoo Finance Chart API (unofficial)",
+    "USOY": "Yahoo Finance Chart API (unofficial)",
+    "QDTE": "Roundhill official website",
+    "YMAX": "Yahoo Finance Chart API (unofficial)",
+    "IWMY": "Yahoo Finance Chart API (unofficial)",
     "TBB": "Yahoo Finance Chart API (unofficial)",
     "PFF": "iShares official website",
     "SCHD": "Yahoo Finance Chart API (unofficial)",
@@ -52,34 +52,9 @@
       "amount_usd": 0.166503
     },
     {
-      "symbol": "YQQQ",
+      "symbol": "QDTE",
       "date": "2026-12-17",
-      "amount_usd": 0.0673
-    },
-    {
-      "symbol": "USOY",
-      "date": "2026-12-17",
-      "amount_usd": 0.0457
-    },
-    {
-      "symbol": "NVDY",
-      "date": "2026-12-17",
-      "amount_usd": 0.0698
-    },
-    {
-      "symbol": "IWMY",
-      "date": "2026-12-17",
-      "amount_usd": 0.0851
-    },
-    {
-      "symbol": "GOOY",
-      "date": "2026-12-17",
-      "amount_usd": 0.0506
-    },
-    {
-      "symbol": "YMAX",
-      "date": "2026-12-16",
-      "amount_usd": 0.0491
+      "amount_usd": 0.122343
     },
     {
       "symbol": "GOF",
@@ -104,17 +79,17 @@
     {
       "symbol": "QDTE",
       "date": "2026-12-10",
-      "amount_usd": 0.123
+      "amount_usd": 0.12255
     },
     {
       "symbol": "NVDY",
       "date": "2026-12-10",
-      "amount_usd": 0.0766
+      "amount_usd": 0.077
     },
     {
       "symbol": "IWMY",
       "date": "2026-12-10",
-      "amount_usd": 0.0898
+      "amount_usd": 0.09
     },
     {
       "symbol": "GOOY",
@@ -124,7 +99,7 @@
     {
       "symbol": "YMAX",
       "date": "2026-12-09",
-      "amount_usd": 0.0497
+      "amount_usd": 0.05
     },
     {
       "symbol": "SCHD",
@@ -134,17 +109,17 @@
     {
       "symbol": "YQQQ",
       "date": "2026-12-03",
-      "amount_usd": 0.0556
+      "amount_usd": 0.056
     },
     {
       "symbol": "USOY",
       "date": "2026-12-03",
-      "amount_usd": 0.0572
+      "amount_usd": 0.057
     },
     {
       "symbol": "QDTE",
       "date": "2026-12-03",
-      "amount_usd": 0.116
+      "amount_usd": 0.115574
     },
     {
       "symbol": "NVDY",
@@ -154,12 +129,12 @@
     {
       "symbol": "IWMY",
       "date": "2026-12-03",
-      "amount_usd": 0.0916
+      "amount_usd": 0.092
     },
     {
       "symbol": "GOOY",
       "date": "2026-12-03",
-      "amount_usd": 0.0583
+      "amount_usd": 0.058
     },
     {
       "symbol": "YMAX",
@@ -174,12 +149,12 @@
     {
       "symbol": "YQQQ",
       "date": "2026-11-27",
-      "amount_usd": 0.0862
+      "amount_usd": 0.086
     },
     {
       "symbol": "USOY",
       "date": "2026-11-27",
-      "amount_usd": 0.0549
+      "amount_usd": 0.055
     },
     {
       "symbol": "NVDY",
@@ -189,57 +164,57 @@
     {
       "symbol": "IWMY",
       "date": "2026-11-27",
-      "amount_usd": 0.0897
+      "amount_usd": 0.09
     },
     {
       "symbol": "GOOY",
       "date": "2026-11-27",
-      "amount_usd": 0.0648
+      "amount_usd": 0.065
     },
     {
       "symbol": "YMAX",
       "date": "2026-11-25",
-      "amount_usd": 0.0481
+      "amount_usd": 0.048
     },
     {
       "symbol": "QDTE",
       "date": "2026-11-25",
-      "amount_usd": 0.127
+      "amount_usd": 0.127329
     },
     {
       "symbol": "YQQQ",
       "date": "2026-11-19",
-      "amount_usd": 0.0434
+      "amount_usd": 0.043
     },
     {
       "symbol": "USOY",
       "date": "2026-11-19",
-      "amount_usd": 0.0568
+      "amount_usd": 0.057
     },
     {
       "symbol": "QDTE",
       "date": "2026-11-19",
-      "amount_usd": 0.124
+      "amount_usd": 0.123712
     },
     {
       "symbol": "NVDY",
       "date": "2026-11-19",
-      "amount_usd": 0.0588
+      "amount_usd": 0.059
     },
     {
       "symbol": "IWMY",
       "date": "2026-11-19",
-      "amount_usd": 0.0909
+      "amount_usd": 0.091
     },
     {
       "symbol": "GOOY",
       "date": "2026-11-19",
-      "amount_usd": 0.0561
+      "amount_usd": 0.056
     },
     {
       "symbol": "YMAX",
       "date": "2026-11-18",
-      "amount_usd": 0.0386
+      "amount_usd": 0.039
     },
     {
       "symbol": "GOF",
@@ -254,42 +229,47 @@
     {
       "symbol": "YQQQ",
       "date": "2026-11-12",
-      "amount_usd": 0.0729
+      "amount_usd": 0.073
     },
     {
       "symbol": "YMAX",
       "date": "2026-11-12",
-      "amount_usd": 0.0265
+      "amount_usd": 0.027
     },
     {
       "symbol": "QDTE",
       "date": "2026-11-12",
-      "amount_usd": 0.125
+      "amount_usd": 0.125392
     },
     {
       "symbol": "NVDY",
       "date": "2026-11-12",
-      "amount_usd": 0.0537
+      "amount_usd": 0.054
     },
     {
       "symbol": "GOOY",
       "date": "2026-11-12",
-      "amount_usd": 0.0675
+      "amount_usd": 0.068
+    },
+    {
+      "symbol": "YMAX",
+      "date": "2026-11-10",
+      "amount_usd": 0.027
     },
     {
       "symbol": "USOY",
       "date": "2026-11-10",
-      "amount_usd": 0.0597
+      "amount_usd": 0.06
     },
     {
       "symbol": "IWMY",
       "date": "2026-11-10",
-      "amount_usd": 0.0928
+      "amount_usd": 0.093
     },
     {
       "symbol": "YQQQ",
       "date": "2026-11-05",
-      "amount_usd": 0.0577
+      "amount_usd": 0.058
     },
     {
       "symbol": "USOY",
@@ -299,27 +279,27 @@
     {
       "symbol": "QDTE",
       "date": "2026-11-05",
-      "amount_usd": 0.158
+      "amount_usd": 0.158112
     },
     {
       "symbol": "NVDY",
       "date": "2026-11-05",
-      "amount_usd": 0.0669
+      "amount_usd": 0.067
     },
     {
       "symbol": "IWMY",
       "date": "2026-11-05",
-      "amount_usd": 0.0957
+      "amount_usd": 0.096
     },
     {
       "symbol": "GOOY",
       "date": "2026-11-05",
-      "amount_usd": 0.0563
+      "amount_usd": 0.056
     },
     {
       "symbol": "YMAX",
       "date": "2026-11-04",
-      "amount_usd": 0.0528
+      "amount_usd": 0.053
     },
     {
       "symbol": "PFF",
@@ -329,17 +309,17 @@
     {
       "symbol": "YQQQ",
       "date": "2026-10-29",
-      "amount_usd": 0.0427
+      "amount_usd": 0.043
     },
     {
       "symbol": "USOY",
       "date": "2026-10-29",
-      "amount_usd": 0.0665
+      "amount_usd": 0.067
     },
     {
       "symbol": "QDTE",
       "date": "2026-10-29",
-      "amount_usd": 0.146
+      "amount_usd": 0.146175
     },
     {
       "symbol": "NVDY",
@@ -349,32 +329,32 @@
     {
       "symbol": "IWMY",
       "date": "2026-10-29",
-      "amount_usd": 0.0967
+      "amount_usd": 0.097
     },
     {
       "symbol": "GOOY",
       "date": "2026-10-29",
-      "amount_usd": 0.0555
+      "amount_usd": 0.056
     },
     {
       "symbol": "YMAX",
       "date": "2026-10-28",
-      "amount_usd": 0.0554
+      "amount_usd": 0.055
     },
     {
       "symbol": "YQQQ",
       "date": "2026-10-22",
-      "amount_usd": 0.0312
+      "amount_usd": 0.031
     },
     {
       "symbol": "USOY",
       "date": "2026-10-22",
-      "amount_usd": 0.0663
+      "amount_usd": 0.066
     },
     {
       "symbol": "QDTE",
       "date": "2026-10-22",
-      "amount_usd": 0.113
+      "amount_usd": 0.113452
     },
     {
       "symbol": "NVDY",
@@ -389,12 +369,12 @@
     {
       "symbol": "GOOY",
       "date": "2026-10-22",
-      "amount_usd": 0.0571
+      "amount_usd": 0.057
     },
     {
       "symbol": "YMAX",
       "date": "2026-10-21",
-      "amount_usd": 0.0563
+      "amount_usd": 0.056
     },
     {
       "symbol": "TBB",
@@ -404,7 +384,7 @@
     {
       "symbol": "YQQQ",
       "date": "2026-10-15",
-      "amount_usd": 0.0351
+      "amount_usd": 0.035
     },
     {
       "symbol": "USOY",
@@ -414,22 +394,22 @@
     {
       "symbol": "QDTE",
       "date": "2026-10-15",
-      "amount_usd": 0.129
+      "amount_usd": 0.129192
     },
     {
       "symbol": "NVDY",
       "date": "2026-10-15",
-      "amount_usd": 0.0797
+      "amount_usd": 0.08
     },
     {
       "symbol": "IWMY",
       "date": "2026-10-15",
-      "amount_usd": 0.0971
+      "amount_usd": 0.097
     },
     {
       "symbol": "GOOY",
       "date": "2026-10-15",
-      "amount_usd": 0.0707
+      "amount_usd": 0.071
     },
     {
       "symbol": "GOF",
@@ -444,12 +424,12 @@
     {
       "symbol": "YMAX",
       "date": "2026-10-14",
-      "amount_usd": 0.0594
+      "amount_usd": 0.059
     },
     {
       "symbol": "YQQQ",
       "date": "2026-10-08",
-      "amount_usd": 0.0338
+      "amount_usd": 0.034
     },
     {
       "symbol": "USOY",
@@ -459,42 +439,42 @@
     {
       "symbol": "QDTE",
       "date": "2026-10-08",
-      "amount_usd": 0.113
+      "amount_usd": 0.11281
     },
     {
       "symbol": "NVDY",
       "date": "2026-10-08",
-      "amount_usd": 0.0761
+      "amount_usd": 0.076
     },
     {
       "symbol": "IWMY",
       "date": "2026-10-08",
-      "amount_usd": 0.0989
+      "amount_usd": 0.099
     },
     {
       "symbol": "GOOY",
       "date": "2026-10-08",
-      "amount_usd": 0.0587
+      "amount_usd": 0.059
     },
     {
       "symbol": "YMAX",
       "date": "2026-10-07",
-      "amount_usd": 0.0603
+      "amount_usd": 0.06
     },
     {
       "symbol": "YQQQ",
       "date": "2026-10-01",
-      "amount_usd": 0.0373
+      "amount_usd": 0.034
     },
     {
       "symbol": "USOY",
       "date": "2026-10-01",
-      "amount_usd": 0.0626
+      "amount_usd": 0.063
     },
     {
       "symbol": "QDTE",
       "date": "2026-10-01",
-      "amount_usd": 0.111
+      "amount_usd": 0.110957
     },
     {
       "symbol": "PFF",
@@ -504,42 +484,42 @@
     {
       "symbol": "NVDY",
       "date": "2026-10-01",
-      "amount_usd": 0.0874
+      "amount_usd": 0.076
     },
     {
       "symbol": "IWMY",
       "date": "2026-10-01",
-      "amount_usd": 0.0991
+      "amount_usd": 0.099
     },
     {
       "symbol": "GOOY",
       "date": "2026-10-01",
-      "amount_usd": 0.0579
+      "amount_usd": 0.058
     },
     {
       "symbol": "YMAX",
       "date": "2026-09-30",
-      "amount_usd": 0.0596
+      "amount_usd": 0.06
     },
     {
       "symbol": "YQQQ",
       "date": "2026-09-24",
-      "amount_usd": 0.0368
+      "amount_usd": 0.037
     },
     {
       "symbol": "USOY",
       "date": "2026-09-24",
-      "amount_usd": 0.0629
+      "amount_usd": 0.063
     },
     {
       "symbol": "QDTE",
       "date": "2026-09-24",
-      "amount_usd": 0.11
+      "amount_usd": 0.109967
     },
     {
       "symbol": "NVDY",
       "date": "2026-09-24",
-      "amount_usd": 0.0995
+      "amount_usd": 0.1
     },
     {
       "symbol": "IWMY",
@@ -549,12 +529,12 @@
     {
       "symbol": "GOOY",
       "date": "2026-09-24",
-      "amount_usd": 0.0605
+      "amount_usd": 0.061
     },
     {
       "symbol": "YMAX",
       "date": "2026-09-23",
-      "amount_usd": 0.0596
+      "amount_usd": 0.06
     },
     {
       "symbol": "SCHD",
@@ -564,37 +544,37 @@
     {
       "symbol": "YQQQ",
       "date": "2026-09-17",
-      "amount_usd": 0.0395
+      "amount_usd": 0.04
     },
     {
       "symbol": "USOY",
       "date": "2026-09-17",
-      "amount_usd": 0.0695
+      "amount_usd": 0.07
     },
     {
       "symbol": "QDTE",
       "date": "2026-09-17",
-      "amount_usd": 0.115
+      "amount_usd": 0.115064
     },
     {
       "symbol": "NVDY",
       "date": "2026-09-17",
-      "amount_usd": 0.0889
+      "amount_usd": 0.089
     },
     {
       "symbol": "IWMY",
       "date": "2026-09-17",
-      "amount_usd": 0.1021
+      "amount_usd": 0.102
     },
     {
       "symbol": "GOOY",
       "date": "2026-09-17",
-      "amount_usd": 0.0597
+      "amount_usd": 0.06
     },
     {
       "symbol": "YMAX",
       "date": "2026-09-16",
-      "amount_usd": 0.0582
+      "amount_usd": 0.058
     },
     {
       "symbol": "GOF",
@@ -609,72 +589,72 @@
     {
       "symbol": "YQQQ",
       "date": "2026-09-10",
-      "amount_usd": 0.0379
+      "amount_usd": 0.038
     },
     {
       "symbol": "USOY",
       "date": "2026-09-10",
-      "amount_usd": 0.0649
+      "amount_usd": 0.065
     },
     {
       "symbol": "QDTE",
       "date": "2026-09-10",
-      "amount_usd": 0.134
+      "amount_usd": 0.133808
     },
     {
       "symbol": "NVDY",
       "date": "2026-09-10",
-      "amount_usd": 0.1011
+      "amount_usd": 0.101
     },
     {
       "symbol": "IWMY",
       "date": "2026-09-10",
-      "amount_usd": 0.1055
+      "amount_usd": 0.106
     },
     {
       "symbol": "GOOY",
       "date": "2026-09-10",
-      "amount_usd": 0.0533
+      "amount_usd": 0.053
     },
     {
       "symbol": "YMAX",
       "date": "2026-09-09",
-      "amount_usd": 0.0598
+      "amount_usd": 0.06
     },
     {
       "symbol": "YQQQ",
       "date": "2026-09-03",
-      "amount_usd": 0.0395
+      "amount_usd": 0.04
     },
     {
       "symbol": "USOY",
       "date": "2026-09-03",
-      "amount_usd": 0.0638
+      "amount_usd": 0.064
     },
     {
       "symbol": "QDTE",
       "date": "2026-09-03",
-      "amount_usd": 0.139
+      "amount_usd": 0.138955
     },
     {
       "symbol": "NVDY",
       "date": "2026-09-03",
-      "amount_usd": 0.0964
+      "amount_usd": 0.096
     },
     {
       "symbol": "IWMY",
       "date": "2026-09-03",
-      "amount_usd": 0.1051
+      "amount_usd": 0.105
     },
     {
       "symbol": "GOOY",
       "date": "2026-09-03",
-      "amount_usd": 0.0662
+      "amount_usd": 0.066
     },
     {
       "symbol": "YMAX",
       "date": "2026-09-02",
-      "amount_usd": 0.0601
+      "amount_usd": 0.06
     },
     {
       "symbol": "PFF",
@@ -684,32 +664,32 @@
     {
       "symbol": "YQQQ",
       "date": "2026-08-27",
-      "amount_usd": 0.0387
+      "amount_usd": 0.039
     },
     {
       "symbol": "USOY",
       "date": "2026-08-27",
-      "amount_usd": 0.0589
+      "amount_usd": 0.059
     },
     {
       "symbol": "QDTE",
       "date": "2026-08-27",
-      "amount_usd": 0.121
+      "amount_usd": 0.120806
     },
     {
       "symbol": "NVDY",
       "date": "2026-08-27",
-      "amount_usd": 0.0928
+      "amount_usd": 0.093
     },
     {
       "symbol": "IWMY",
       "date": "2026-08-27",
-      "amount_usd": 0.1085
+      "amount_usd": 0.109
     },
     {
       "symbol": "GOOY",
       "date": "2026-08-27",
-      "amount_usd": 0.0798
+      "amount_usd": 0.08
     },
     {
       "symbol": "YMAX",
@@ -719,17 +699,17 @@
     {
       "symbol": "YQQQ",
       "date": "2026-08-20",
-      "amount_usd": 0.0378
+      "amount_usd": 0.038
     },
     {
       "symbol": "USOY",
       "date": "2026-08-20",
-      "amount_usd": 0.0618
+      "amount_usd": 0.062
     },
     {
       "symbol": "QDTE",
       "date": "2026-08-20",
-      "amount_usd": 0.279
+      "amount_usd": 0.278813
     },
     {
       "symbol": "NVDY",
@@ -739,17 +719,17 @@
     {
       "symbol": "IWMY",
       "date": "2026-08-20",
-      "amount_usd": 0.1097
+      "amount_usd": 0.11
     },
     {
       "symbol": "GOOY",
       "date": "2026-08-20",
-      "amount_usd": 0.0715
+      "amount_usd": 0.072
     },
     {
       "symbol": "YMAX",
       "date": "2026-08-19",
-      "amount_usd": 0.0599
+      "amount_usd": 0.06
     },
     {
       "symbol": "GOF",
@@ -764,22 +744,22 @@
     {
       "symbol": "YQQQ",
       "date": "2026-08-13",
-      "amount_usd": 0.0392
+      "amount_usd": 0.039
     },
     {
       "symbol": "USOY",
       "date": "2026-08-13",
-      "amount_usd": 0.0682
+      "amount_usd": 0.068
     },
     {
       "symbol": "QDTE",
       "date": "2026-08-13",
-      "amount_usd": 0.208
+      "amount_usd": 0.20774
     },
     {
       "symbol": "NVDY",
       "date": "2026-08-13",
-      "amount_usd": 0.0988
+      "amount_usd": 0.099
     },
     {
       "symbol": "IWMY",
@@ -789,47 +769,47 @@
     {
       "symbol": "GOOY",
       "date": "2026-08-13",
-      "amount_usd": 0.0715
+      "amount_usd": 0.072
     },
     {
       "symbol": "YMAX",
       "date": "2026-08-12",
-      "amount_usd": 0.0608
+      "amount_usd": 0.061
     },
     {
       "symbol": "YQQQ",
       "date": "2026-08-06",
-      "amount_usd": 0.0587
+      "amount_usd": 0.059
     },
     {
       "symbol": "USOY",
       "date": "2026-08-06",
-      "amount_usd": 0.0642
+      "amount_usd": 0.064
     },
     {
       "symbol": "QDTE",
       "date": "2026-08-06",
-      "amount_usd": 0.137
+      "amount_usd": 0.136996
     },
     {
       "symbol": "NVDY",
       "date": "2026-08-06",
-      "amount_usd": 0.0966
+      "amount_usd": 0.097
     },
     {
       "symbol": "IWMY",
       "date": "2026-08-06",
-      "amount_usd": 0.1119
+      "amount_usd": 0.112
     },
     {
       "symbol": "GOOY",
       "date": "2026-08-06",
-      "amount_usd": 0.0935
+      "amount_usd": 0.094
     },
     {
       "symbol": "YMAX",
       "date": "2026-08-05",
-      "amount_usd": 0.0588
+      "amount_usd": 0.059
     },
     {
       "symbol": "PFF",
@@ -839,72 +819,72 @@
     {
       "symbol": "YQQQ",
       "date": "2026-07-30",
-      "amount_usd": 0.0651
+      "amount_usd": 0.065
     },
     {
       "symbol": "USOY",
       "date": "2026-07-30",
-      "amount_usd": 0.0666
+      "amount_usd": 0.067
     },
     {
       "symbol": "QDTE",
       "date": "2026-07-30",
-      "amount_usd": 0.137
+      "amount_usd": 0.136654
     },
     {
       "symbol": "NVDY",
       "date": "2026-07-30",
-      "amount_usd": 0.1187
+      "amount_usd": 0.119
     },
     {
       "symbol": "IWMY",
       "date": "2026-07-30",
-      "amount_usd": 0.1096
+      "amount_usd": 0.11
     },
     {
       "symbol": "GOOY",
       "date": "2026-07-30",
-      "amount_usd": 0.0862
+      "amount_usd": 0.086
     },
     {
       "symbol": "YMAX",
       "date": "2026-07-29",
-      "amount_usd": 0.0574
+      "amount_usd": 0.057
     },
     {
       "symbol": "YQQQ",
       "date": "2026-07-23",
-      "amount_usd": 0.0705
+      "amount_usd": 0.071
     },
     {
       "symbol": "USOY",
       "date": "2026-07-23",
-      "amount_usd": 0.0702
+      "amount_usd": 0.07
     },
     {
       "symbol": "QDTE",
       "date": "2026-07-23",
-      "amount_usd": 0.23
+      "amount_usd": 0.230242
     },
     {
       "symbol": "NVDY",
       "date": "2026-07-23",
-      "amount_usd": 0.0937
+      "amount_usd": 0.094
     },
     {
       "symbol": "IWMY",
       "date": "2026-07-23",
-      "amount_usd": 0.1114
+      "amount_usd": 0.111
     },
     {
       "symbol": "GOOY",
       "date": "2026-07-23",
-      "amount_usd": 0.0782
+      "amount_usd": 0.078
     },
     {
       "symbol": "YMAX",
       "date": "2026-07-22",
-      "amount_usd": 0.0691
+      "amount_usd": 0.069
     },
     {
       "symbol": "TBB",
@@ -914,37 +894,37 @@
     {
       "symbol": "YQQQ",
       "date": "2026-07-16",
-      "amount_usd": 0.0542
+      "amount_usd": 0.054
     },
     {
       "symbol": "USOY",
       "date": "2026-07-16",
-      "amount_usd": 0.0549
+      "amount_usd": 0.055
     },
     {
       "symbol": "QDTE",
       "date": "2026-07-16",
-      "amount_usd": 0.209
+      "amount_usd": 0.208913
     },
     {
       "symbol": "NVDY",
       "date": "2026-07-16",
-      "amount_usd": 0.0963
+      "amount_usd": 0.096
     },
     {
       "symbol": "IWMY",
       "date": "2026-07-16",
-      "amount_usd": 0.1112
+      "amount_usd": 0.111
     },
     {
       "symbol": "GOOY",
       "date": "2026-07-16",
-      "amount_usd": 0.0734
+      "amount_usd": 0.073
     },
     {
       "symbol": "YMAX",
       "date": "2026-07-15",
-      "amount_usd": 0.0726
+      "amount_usd": 0.073
     },
     {
       "symbol": "GOF",
@@ -959,72 +939,72 @@
     {
       "symbol": "YQQQ",
       "date": "2026-07-09",
-      "amount_usd": 0.0548
+      "amount_usd": 0.055
     },
     {
       "symbol": "USOY",
       "date": "2026-07-09",
-      "amount_usd": 0.0511
+      "amount_usd": 0.051
     },
     {
       "symbol": "QDTE",
       "date": "2026-07-09",
-      "amount_usd": 0.203
+      "amount_usd": 0.20275
     },
     {
       "symbol": "NVDY",
       "date": "2026-07-09",
-      "amount_usd": 0.0971
+      "amount_usd": 0.097
     },
     {
       "symbol": "IWMY",
       "date": "2026-07-09",
-      "amount_usd": 0.1124
+      "amount_usd": 0.112
     },
     {
       "symbol": "GOOY",
       "date": "2026-07-09",
-      "amount_usd": 0.0744
+      "amount_usd": 0.074
     },
     {
       "symbol": "YMAX",
       "date": "2026-07-08",
-      "amount_usd": 0.0709
+      "amount_usd": 0.071
     },
     {
       "symbol": "YQQQ",
       "date": "2026-07-02",
-      "amount_usd": 0.0516
+      "amount_usd": 0.052
     },
     {
       "symbol": "USOY",
       "date": "2026-07-02",
-      "amount_usd": 0.0609
+      "amount_usd": 0.061
     },
     {
       "symbol": "NVDY",
       "date": "2026-07-02",
-      "amount_usd": 0.0984
+      "amount_usd": 0.098
     },
     {
       "symbol": "IWMY",
       "date": "2026-07-02",
-      "amount_usd": 0.1144
+      "amount_usd": 0.114
     },
     {
       "symbol": "GOOY",
       "date": "2026-07-02",
-      "amount_usd": 0.0796
+      "amount_usd": 0.08
     },
     {
       "symbol": "YMAX",
       "date": "2026-07-01",
-      "amount_usd": 0.0727
+      "amount_usd": 0.073
     },
     {
       "symbol": "QDTE",
       "date": "2026-07-01",
-      "amount_usd": 0.243
+      "amount_usd": 0.242945
     },
     {
       "symbol": "PFF",
@@ -1034,27 +1014,27 @@
     {
       "symbol": "YQQQ",
       "date": "2026-06-25",
-      "amount_usd": 0.0483
+      "amount_usd": 0.048
     },
     {
       "symbol": "USOY",
       "date": "2026-06-25",
-      "amount_usd": 0.0635
+      "amount_usd": 0.064
     },
     {
       "symbol": "QDTE",
       "date": "2026-06-25",
-      "amount_usd": 0.236
+      "amount_usd": 0.236456
     },
     {
       "symbol": "NVDY",
       "date": "2026-06-25",
-      "amount_usd": 0.1005
+      "amount_usd": 0.101
     },
     {
       "symbol": "IWMY",
       "date": "2026-06-25",
-      "amount_usd": 0.1136
+      "amount_usd": 0.114
     },
     {
       "symbol": "GOOY",
@@ -1064,7 +1044,7 @@
     {
       "symbol": "YMAX",
       "date": "2026-06-24",
-      "amount_usd": 0.0756
+      "amount_usd": 0.076
     },
     {
       "symbol": "SCHD",
@@ -1074,12 +1054,12 @@
     {
       "symbol": "YQQQ",
       "date": "2026-06-18",
-      "amount_usd": 0.0401
+      "amount_usd": 0.04
     },
     {
       "symbol": "USOY",
       "date": "2026-06-18",
-      "amount_usd": 0.0686
+      "amount_usd": 0.069
     },
     {
       "symbol": "NVDY",
@@ -1089,22 +1069,22 @@
     {
       "symbol": "IWMY",
       "date": "2026-06-18",
-      "amount_usd": 0.1129
+      "amount_usd": 0.113
     },
     {
       "symbol": "GOOY",
       "date": "2026-06-18",
-      "amount_usd": 0.0838
+      "amount_usd": 0.084
     },
     {
       "symbol": "YMAX",
       "date": "2026-06-17",
-      "amount_usd": 0.0766
+      "amount_usd": 0.077
     },
     {
       "symbol": "QDTE",
       "date": "2026-06-17",
-      "amount_usd": 0.125
+      "amount_usd": 0.124672
     },
     {
       "symbol": "GOF",
@@ -1119,27 +1099,27 @@
     {
       "symbol": "YQQQ",
       "date": "2026-06-11",
-      "amount_usd": 0.0419
+      "amount_usd": 0.042
     },
     {
       "symbol": "USOY",
       "date": "2026-06-11",
-      "amount_usd": 0.0778
+      "amount_usd": 0.078
     },
     {
       "symbol": "QDTE",
       "date": "2026-06-11",
-      "amount_usd": 0.151
+      "amount_usd": 0.151381
     },
     {
       "symbol": "NVDY",
       "date": "2026-06-11",
-      "amount_usd": 0.1194
+      "amount_usd": 0.119
     },
     {
       "symbol": "IWMY",
       "date": "2026-06-11",
-      "amount_usd": 0.1109
+      "amount_usd": 0.111
     },
     {
       "symbol": "GOOY",
@@ -1149,7 +1129,7 @@
     {
       "symbol": "YMAX",
       "date": "2026-06-10",
-      "amount_usd": 0.0795
+      "amount_usd": 0.08
     },
     {
       "symbol": "YQQQ",
@@ -1159,32 +1139,32 @@
     {
       "symbol": "USOY",
       "date": "2026-06-04",
-      "amount_usd": 0.0805
+      "amount_usd": 0.081
     },
     {
       "symbol": "QDTE",
       "date": "2026-06-04",
-      "amount_usd": 0.238
+      "amount_usd": 0.237513
     },
     {
       "symbol": "NVDY",
       "date": "2026-06-04",
-      "amount_usd": 0.1313
+      "amount_usd": 0.131
     },
     {
       "symbol": "IWMY",
       "date": "2026-06-04",
-      "amount_usd": 0.1143
+      "amount_usd": 0.114
     },
     {
       "symbol": "GOOY",
       "date": "2026-06-04",
-      "amount_usd": 0.0844
+      "amount_usd": 0.084
     },
     {
       "symbol": "YMAX",
       "date": "2026-06-03",
-      "amount_usd": 0.0931
+      "amount_usd": 0.093
     },
     {
       "symbol": "PFF",
@@ -1194,72 +1174,72 @@
     {
       "symbol": "YQQQ",
       "date": "2026-05-28",
-      "amount_usd": 0.0439
+      "amount_usd": 0.044
     },
     {
       "symbol": "USOY",
       "date": "2026-05-28",
-      "amount_usd": 0.0814
+      "amount_usd": 0.081
     },
     {
       "symbol": "QDTE",
       "date": "2026-05-28",
-      "amount_usd": 0.283
+      "amount_usd": 0.282804
     },
     {
       "symbol": "NVDY",
       "date": "2026-05-28",
-      "amount_usd": 0.1247
+      "amount_usd": 0.125
     },
     {
       "symbol": "IWMY",
       "date": "2026-05-28",
-      "amount_usd": 0.1144
+      "amount_usd": 0.114
     },
     {
       "symbol": "GOOY",
       "date": "2026-05-28",
-      "amount_usd": 0.1507
+      "amount_usd": 0.151
     },
     {
       "symbol": "YMAX",
       "date": "2026-05-27",
-      "amount_usd": 0.0902
+      "amount_usd": 0.09
     },
     {
       "symbol": "YQQQ",
       "date": "2026-05-21",
-      "amount_usd": 0.0434
+      "amount_usd": 0.043
     },
     {
       "symbol": "USOY",
       "date": "2026-05-21",
-      "amount_usd": 0.0883
+      "amount_usd": 0.088
     },
     {
       "symbol": "QDTE",
       "date": "2026-05-21",
-      "amount_usd": 0.172
+      "amount_usd": 0.172256
     },
     {
       "symbol": "NVDY",
       "date": "2026-05-21",
-      "amount_usd": 0.1354
+      "amount_usd": 0.135
     },
     {
       "symbol": "IWMY",
       "date": "2026-05-21",
-      "amount_usd": 0.1089
+      "amount_usd": 0.109
     },
     {
       "symbol": "GOOY",
       "date": "2026-05-21",
-      "amount_usd": 0.1818
+      "amount_usd": 0.182
     },
     {
       "symbol": "YMAX",
       "date": "2026-05-20",
-      "amount_usd": 0.0905
+      "amount_usd": 0.091
     },
     {
       "symbol": "GOF",
@@ -1274,22 +1254,22 @@
     {
       "symbol": "YQQQ",
       "date": "2026-05-14",
-      "amount_usd": 0.0435
+      "amount_usd": 0.044
     },
     {
       "symbol": "USOY",
       "date": "2026-05-14",
-      "amount_usd": 0.0837
+      "amount_usd": 0.084
     },
     {
       "symbol": "QDTE",
       "date": "2026-05-14",
-      "amount_usd": 0.21
+      "amount_usd": 0.210416
     },
     {
       "symbol": "NVDY",
       "date": "2026-05-14",
-      "amount_usd": 0.1509
+      "amount_usd": 0.151
     },
     {
       "symbol": "IWMY",
@@ -1299,7 +1279,7 @@
     {
       "symbol": "GOOY",
       "date": "2026-05-14",
-      "amount_usd": 0.2433
+      "amount_usd": 0.243
     },
     {
       "symbol": "YMAX",
@@ -1309,37 +1289,37 @@
     {
       "symbol": "YQQQ",
       "date": "2026-05-07",
-      "amount_usd": 0.0475
+      "amount_usd": 0.048
     },
     {
       "symbol": "USOY",
       "date": "2026-05-07",
-      "amount_usd": 0.0867
+      "amount_usd": 0.087
     },
     {
       "symbol": "QDTE",
       "date": "2026-05-07",
-      "amount_usd": 0.166
+      "amount_usd": 0.166077
     },
     {
       "symbol": "NVDY",
       "date": "2026-05-07",
-      "amount_usd": 0.1281
+      "amount_usd": 0.128
     },
     {
       "symbol": "IWMY",
       "date": "2026-05-07",
-      "amount_usd": 0.1141
+      "amount_usd": 0.114
     },
     {
       "symbol": "GOOY",
       "date": "2026-05-07",
-      "amount_usd": 0.2969
+      "amount_usd": 0.297
     },
     {
       "symbol": "YMAX",
       "date": "2026-05-06",
-      "amount_usd": 0.0824
+      "amount_usd": 0.082
     },
     {
       "symbol": "PFF",
@@ -1349,82 +1329,82 @@
     {
       "symbol": "YQQQ",
       "date": "2026-04-30",
-      "amount_usd": 0.0508
+      "amount_usd": 0.051
     },
     {
       "symbol": "USOY",
       "date": "2026-04-30",
-      "amount_usd": 0.0838
+      "amount_usd": 0.084
     },
     {
       "symbol": "QDTE",
       "date": "2026-04-30",
-      "amount_usd": 0.157
+      "amount_usd": 0.157005
     },
     {
       "symbol": "NVDY",
       "date": "2026-04-30",
-      "amount_usd": 0.2072
+      "amount_usd": 0.207
     },
     {
       "symbol": "IWMY",
       "date": "2026-04-30",
-      "amount_usd": 0.1125
+      "amount_usd": 0.113
     },
     {
       "symbol": "GOOY",
       "date": "2026-04-30",
-      "amount_usd": 0.2247
+      "amount_usd": 0.225
     },
     {
       "symbol": "YMAX",
       "date": "2026-04-29",
-      "amount_usd": 0.0997
+      "amount_usd": 0.1
     },
     {
       "symbol": "YQQQ",
       "date": "2026-04-23",
-      "amount_usd": 0.0591
+      "amount_usd": 0.059
     },
     {
       "symbol": "USOY",
       "date": "2026-04-23",
-      "amount_usd": 0.0798
+      "amount_usd": 0.08
     },
     {
       "symbol": "QDTE",
       "date": "2026-04-23",
-      "amount_usd": 0.163
+      "amount_usd": 0.163019
     },
     {
       "symbol": "NVDY",
       "date": "2026-04-23",
-      "amount_usd": 0.1401
+      "amount_usd": 0.14
     },
     {
       "symbol": "IWMY",
       "date": "2026-04-23",
-      "amount_usd": 0.1123
+      "amount_usd": 0.112
     },
     {
       "symbol": "GOOY",
       "date": "2026-04-23",
-      "amount_usd": 0.1214
+      "amount_usd": 0.121
     },
     {
       "symbol": "YMAX",
       "date": "2026-04-22",
-      "amount_usd": 0.0998
+      "amount_usd": 0.1
     },
     {
       "symbol": "YQQQ",
       "date": "2026-04-16",
-      "amount_usd": 0.0624
+      "amount_usd": 0.062
     },
     {
       "symbol": "USOY",
       "date": "2026-04-16",
-      "amount_usd": 0.0812
+      "amount_usd": 0.081
     },
     {
       "symbol": "TBB",
@@ -1434,27 +1414,27 @@
     {
       "symbol": "QDTE",
       "date": "2026-04-16",
-      "amount_usd": 0.099
+      "amount_usd": 0.098851
     },
     {
       "symbol": "NVDY",
       "date": "2026-04-16",
-      "amount_usd": 0.1161
+      "amount_usd": 0.116
     },
     {
       "symbol": "IWMY",
       "date": "2026-04-16",
-      "amount_usd": 0.1111
+      "amount_usd": 0.111
     },
     {
       "symbol": "GOOY",
       "date": "2026-04-16",
-      "amount_usd": 0.0923
+      "amount_usd": 0.092
     },
     {
       "symbol": "YMAX",
       "date": "2026-04-15",
-      "amount_usd": 0.0921
+      "amount_usd": 0.092
     },
     {
       "symbol": "GOF",
@@ -1469,72 +1449,72 @@
     {
       "symbol": "YQQQ",
       "date": "2026-04-09",
-      "amount_usd": 0.0783
+      "amount_usd": 0.078
     },
     {
       "symbol": "USOY",
       "date": "2026-04-09",
-      "amount_usd": 0.0885
+      "amount_usd": 0.089
     },
     {
       "symbol": "QDTE",
       "date": "2026-04-09",
-      "amount_usd": 0.104
+      "amount_usd": 0.103656
     },
     {
       "symbol": "NVDY",
       "date": "2026-04-09",
-      "amount_usd": 0.1111
+      "amount_usd": 0.111
     },
     {
       "symbol": "IWMY",
       "date": "2026-04-09",
-      "amount_usd": 0.1054
+      "amount_usd": 0.105
     },
     {
       "symbol": "GOOY",
       "date": "2026-04-09",
-      "amount_usd": 0.0854
+      "amount_usd": 0.085
     },
     {
       "symbol": "YMAX",
       "date": "2026-04-08",
-      "amount_usd": 0.0901
+      "amount_usd": 0.09
     },
     {
       "symbol": "YQQQ",
       "date": "2026-04-02",
-      "amount_usd": 0.1069
+      "amount_usd": 0.107
     },
     {
       "symbol": "USOY",
       "date": "2026-04-02",
-      "amount_usd": 0.0968
+      "amount_usd": 0.097
     },
     {
       "symbol": "NVDY",
       "date": "2026-04-02",
-      "amount_usd": 0.1148
+      "amount_usd": 0.115
     },
     {
       "symbol": "IWMY",
       "date": "2026-04-02",
-      "amount_usd": 0.1011
+      "amount_usd": 0.101
     },
     {
       "symbol": "GOOY",
       "date": "2026-04-02",
-      "amount_usd": 0.0789
+      "amount_usd": 0.079
     },
     {
       "symbol": "YMAX",
       "date": "2026-04-01",
-      "amount_usd": 0.0875
+      "amount_usd": 0.088
     },
     {
       "symbol": "QDTE",
       "date": "2026-04-01",
-      "amount_usd": 0.159
+      "amount_usd": 0.159005
     },
     {
       "symbol": "PFF",
@@ -1549,32 +1529,32 @@
     {
       "symbol": "USOY",
       "date": "2026-03-26",
-      "amount_usd": 0.0911
+      "amount_usd": 0.091
     },
     {
       "symbol": "QDTE",
       "date": "2026-03-26",
-      "amount_usd": 0.113
+      "amount_usd": 0.113394
     },
     {
       "symbol": "NVDY",
       "date": "2026-03-26",
-      "amount_usd": 0.1195
+      "amount_usd": 0.12
     },
     {
       "symbol": "IWMY",
       "date": "2026-03-26",
-      "amount_usd": 0.1055
+      "amount_usd": 0.106
     },
     {
       "symbol": "GOOY",
       "date": "2026-03-26",
-      "amount_usd": 0.0818
+      "amount_usd": 0.082
     },
     {
       "symbol": "YMAX",
       "date": "2026-03-25",
-      "amount_usd": 0.0336
+      "amount_usd": 0.034
     },
     {
       "symbol": "SCHD",
@@ -1584,37 +1564,37 @@
     {
       "symbol": "YQQQ",
       "date": "2026-03-19",
-      "amount_usd": 0.0713
+      "amount_usd": 0.071
     },
     {
       "symbol": "USOY",
       "date": "2026-03-19",
-      "amount_usd": 0.0907
+      "amount_usd": 0.091
     },
     {
       "symbol": "QDTE",
       "date": "2026-03-19",
-      "amount_usd": 0.125
+      "amount_usd": 0.124832
     },
     {
       "symbol": "NVDY",
       "date": "2026-03-19",
-      "amount_usd": 0.1332
+      "amount_usd": 0.133
     },
     {
       "symbol": "IWMY",
       "date": "2026-03-19",
-      "amount_usd": 0.1072
+      "amount_usd": 0.107
     },
     {
       "symbol": "GOOY",
       "date": "2026-03-19",
-      "amount_usd": 0.0846
+      "amount_usd": 0.085
     },
     {
       "symbol": "YMAX",
       "date": "2026-03-18",
-      "amount_usd": 0.0824
+      "amount_usd": 0.082
     },
     {
       "symbol": "CLM",
@@ -1629,22 +1609,22 @@
     {
       "symbol": "YQQQ",
       "date": "2026-03-12",
-      "amount_usd": 0.0674
+      "amount_usd": 0.067
     },
     {
       "symbol": "USOY",
       "date": "2026-03-12",
-      "amount_usd": 0.1103
+      "amount_usd": 0.11
     },
     {
       "symbol": "QDTE",
       "date": "2026-03-12",
-      "amount_usd": 0.187
+      "amount_usd": 0.186846
     },
     {
       "symbol": "NVDY",
       "date": "2026-03-12",
-      "amount_usd": 0.1197
+      "amount_usd": 0.12
     },
     {
       "symbol": "IWMY",
@@ -1654,37 +1634,37 @@
     {
       "symbol": "GOOY",
       "date": "2026-03-12",
-      "amount_usd": 0.0871
+      "amount_usd": 0.087
     },
     {
       "symbol": "YMAX",
       "date": "2026-03-11",
-      "amount_usd": 0.0827
+      "amount_usd": 0.083
     },
     {
       "symbol": "YQQQ",
       "date": "2026-03-05",
-      "amount_usd": 0.0671
+      "amount_usd": 0.067
     },
     {
       "symbol": "USOY",
       "date": "2026-03-05",
-      "amount_usd": 0.0741
+      "amount_usd": 0.074
     },
     {
       "symbol": "QDTE",
       "date": "2026-03-05",
-      "amount_usd": 0.195
+      "amount_usd": 0.195197
     },
     {
       "symbol": "NVDY",
       "date": "2026-03-05",
-      "amount_usd": 0.1162
+      "amount_usd": 0.116
     },
     {
       "symbol": "IWMY",
       "date": "2026-03-05",
-      "amount_usd": 0.1123
+      "amount_usd": 0.112
     },
     {
       "symbol": "GOOY",
@@ -1694,47 +1674,47 @@
     {
       "symbol": "YMAX",
       "date": "2026-03-04",
-      "amount_usd": 0.0805
+      "amount_usd": 0.081
     },
     {
       "symbol": "YQQQ",
       "date": "2026-02-26",
-      "amount_usd": 0.0556
+      "amount_usd": 0.056
     },
     {
       "symbol": "USOY",
       "date": "2026-02-26",
-      "amount_usd": 0.0709
+      "amount_usd": 0.071
     },
     {
       "symbol": "QDTE",
       "date": "2026-02-26",
-      "amount_usd": 0.221
+      "amount_usd": 0.221489
     },
     {
       "symbol": "NVDY",
       "date": "2026-02-26",
-      "amount_usd": 0.1151
+      "amount_usd": 0.115
     },
     {
       "symbol": "IWMY",
       "date": "2026-02-26",
-      "amount_usd": 0.1151
+      "amount_usd": 0.115
     },
     {
       "symbol": "GOOY",
       "date": "2026-02-26",
-      "amount_usd": 0.1048
+      "amount_usd": 0.105
     },
     {
       "symbol": "YMAX",
       "date": "2026-02-25",
-      "amount_usd": 0.0719
+      "amount_usd": 0.072
     },
     {
       "symbol": "YQQQ",
       "date": "2026-02-19",
-      "amount_usd": 0.0681
+      "amount_usd": 0.068
     },
     {
       "symbol": "USOY",
@@ -1744,27 +1724,27 @@
     {
       "symbol": "QDTE",
       "date": "2026-02-19",
-      "amount_usd": 0.27
+      "amount_usd": 0.269995
     },
     {
       "symbol": "NVDY",
       "date": "2026-02-19",
-      "amount_usd": 0.0944
+      "amount_usd": 0.094
     },
     {
       "symbol": "IWMY",
       "date": "2026-02-19",
-      "amount_usd": 0.1158
+      "amount_usd": 0.116
     },
     {
       "symbol": "GOOY",
       "date": "2026-02-19",
-      "amount_usd": 0.1017
+      "amount_usd": 0.102
     },
     {
       "symbol": "YMAX",
       "date": "2026-02-18",
-      "amount_usd": 0.0778
+      "amount_usd": 0.078
     },
     {
       "symbol": "CLM",
@@ -1784,52 +1764,52 @@
     {
       "symbol": "USOY",
       "date": "2026-02-12",
-      "amount_usd": 0.0698
+      "amount_usd": 0.07
     },
     {
       "symbol": "QDTE",
       "date": "2026-02-12",
-      "amount_usd": 0.14
+      "amount_usd": 0.140091
     },
     {
       "symbol": "NVDY",
       "date": "2026-02-12",
-      "amount_usd": 0.1057
+      "amount_usd": 0.106
     },
     {
       "symbol": "IWMY",
       "date": "2026-02-12",
-      "amount_usd": 0.1177
+      "amount_usd": 0.118
     },
     {
       "symbol": "GOOY",
       "date": "2026-02-12",
-      "amount_usd": 0.0958
+      "amount_usd": 0.096
     },
     {
       "symbol": "YMAX",
       "date": "2026-02-11",
-      "amount_usd": 0.0743
+      "amount_usd": 0.074
     },
     {
       "symbol": "YQQQ",
       "date": "2026-02-05",
-      "amount_usd": 0.0393
+      "amount_usd": 0.039
     },
     {
       "symbol": "USOY",
       "date": "2026-02-05",
-      "amount_usd": 0.0679
+      "amount_usd": 0.068
     },
     {
       "symbol": "QDTE",
       "date": "2026-02-05",
-      "amount_usd": 0.073
+      "amount_usd": 0.072719
     },
     {
       "symbol": "NVDY",
       "date": "2026-02-05",
-      "amount_usd": 0.0939
+      "amount_usd": 0.094
     },
     {
       "symbol": "IWMY",
@@ -1839,42 +1819,42 @@
     {
       "symbol": "GOOY",
       "date": "2026-02-05",
-      "amount_usd": 0.1124
+      "amount_usd": 0.112
     },
     {
       "symbol": "YMAX",
       "date": "2026-02-04",
-      "amount_usd": 0.0821
+      "amount_usd": 0.082
     },
     {
       "symbol": "YQQQ",
       "date": "2026-01-29",
-      "amount_usd": 0.0352
+      "amount_usd": 0.035
     },
     {
       "symbol": "USOY",
       "date": "2026-01-29",
-      "amount_usd": 0.0671
+      "amount_usd": 0.067
     },
     {
       "symbol": "QDTE",
       "date": "2026-01-29",
-      "amount_usd": 0.099
+      "amount_usd": 0.098801
     },
     {
       "symbol": "NVDY",
       "date": "2026-01-29",
-      "amount_usd": 0.1076
+      "amount_usd": 0.108
     },
     {
       "symbol": "IWMY",
       "date": "2026-01-29",
-      "amount_usd": 0.1184
+      "amount_usd": 0.118
     },
     {
       "symbol": "GOOY",
       "date": "2026-01-29",
-      "amount_usd": 0.1032
+      "amount_usd": 0.103
     },
     {
       "symbol": "YMAX",
@@ -1884,37 +1864,37 @@
     {
       "symbol": "YQQQ",
       "date": "2026-01-22",
-      "amount_usd": 0.0387
+      "amount_usd": 0.039
     },
     {
       "symbol": "USOY",
       "date": "2026-01-22",
-      "amount_usd": 0.0655
+      "amount_usd": 0.066
     },
     {
       "symbol": "QDTE",
       "date": "2026-01-22",
-      "amount_usd": 0.177
+      "amount_usd": 0.177274
     },
     {
       "symbol": "NVDY",
       "date": "2026-01-22",
-      "amount_usd": 0.0848
+      "amount_usd": 0.085
     },
     {
       "symbol": "IWMY",
       "date": "2026-01-22",
-      "amount_usd": 0.1185
+      "amount_usd": 0.119
     },
     {
       "symbol": "GOOY",
       "date": "2026-01-22",
-      "amount_usd": 0.1052
+      "amount_usd": 0.105
     },
     {
       "symbol": "YMAX",
       "date": "2026-01-21",
-      "amount_usd": 0.0824
+      "amount_usd": 0.082
     },
     {
       "symbol": "TBB",
@@ -1924,17 +1904,17 @@
     {
       "symbol": "YQQQ",
       "date": "2026-01-15",
-      "amount_usd": 0.0373
+      "amount_usd": 0.037
     },
     {
       "symbol": "USOY",
       "date": "2026-01-15",
-      "amount_usd": 0.0664
+      "amount_usd": 0.066
     },
     {
       "symbol": "QDTE",
       "date": "2026-01-15",
-      "amount_usd": 0.118
+      "amount_usd": 0.118362
     },
     {
       "symbol": "NVDY",
@@ -1949,7 +1929,7 @@
     {
       "symbol": "GOOY",
       "date": "2026-01-15",
-      "amount_usd": 0.0981
+      "amount_usd": 0.098
     },
     {
       "symbol": "GOF",
@@ -1964,7 +1944,7 @@
     {
       "symbol": "YMAX",
       "date": "2026-01-14",
-      "amount_usd": 0.0816
+      "amount_usd": 0.082
     },
     {
       "symbol": "YQQQ",
@@ -1979,22 +1959,22 @@
     {
       "symbol": "QDTE",
       "date": "2026-01-08",
-      "amount_usd": 0.158
+      "amount_usd": 0.158411
     },
     {
       "symbol": "NVDY",
       "date": "2026-01-08",
-      "amount_usd": 0.1054
+      "amount_usd": 0.105
     },
     {
       "symbol": "IWMY",
       "date": "2026-01-08",
-      "amount_usd": 0.1178
+      "amount_usd": 0.118
     },
     {
       "symbol": "GOOY",
       "date": "2026-01-08",
-      "amount_usd": 0.0799
+      "amount_usd": 0.08
     },
     {
       "symbol": "YMAX",
@@ -2004,17 +1984,17 @@
     {
       "symbol": "YQQQ",
       "date": "2026-01-02",
-      "amount_usd": 0.0423
+      "amount_usd": 0.042
     },
     {
       "symbol": "NVDY",
       "date": "2026-01-02",
-      "amount_usd": 0.1435
+      "amount_usd": 0.144
     },
     {
       "symbol": "GOOY",
       "date": "2026-01-02",
-      "amount_usd": 0.0846
+      "amount_usd": 0.085
     },
     {
       "symbol": "YMAX",
@@ -2024,17 +2004,17 @@
     {
       "symbol": "USOY",
       "date": "2025-12-31",
-      "amount_usd": 0.0527
+      "amount_usd": 0.053
     },
     {
       "symbol": "QDTE",
       "date": "2025-12-31",
-      "amount_usd": 1.721
+      "amount_usd": 1.721033
     },
     {
       "symbol": "IWMY",
       "date": "2025-12-31",
-      "amount_usd": 0.1163
+      "amount_usd": 0.116
     },
     {
       "symbol": "YQQQ",
@@ -2044,32 +2024,32 @@
     {
       "symbol": "NVDY",
       "date": "2025-12-26",
-      "amount_usd": 0.1156
+      "amount_usd": 0.116
     },
     {
       "symbol": "GOOY",
       "date": "2025-12-26",
-      "amount_usd": 0.0869
+      "amount_usd": 0.087
     },
     {
       "symbol": "YMAX",
       "date": "2025-12-24",
-      "amount_usd": 0.0944
+      "amount_usd": 0.094
     },
     {
       "symbol": "USOY",
       "date": "2025-12-24",
-      "amount_usd": 0.0529
+      "amount_usd": 0.053
     },
     {
       "symbol": "QDTE",
       "date": "2025-12-24",
-      "amount_usd": 1.915
+      "amount_usd": 1.915136
     },
     {
       "symbol": "IWMY",
       "date": "2025-12-24",
-      "amount_usd": 0.1188
+      "amount_usd": 0.119
     },
     {
       "symbol": "YQQQ",
@@ -2084,27 +2064,27 @@
     {
       "symbol": "QDTE",
       "date": "2025-12-18",
-      "amount_usd": 0.202
+      "amount_usd": 0.202494
     },
     {
       "symbol": "NVDY",
       "date": "2025-12-18",
-      "amount_usd": 0.1174
+      "amount_usd": 0.117
     },
     {
       "symbol": "IWMY",
       "date": "2025-12-18",
-      "amount_usd": 0.1177
+      "amount_usd": 0.118
     },
     {
       "symbol": "GOOY",
       "date": "2025-12-18",
-      "amount_usd": 0.0917
+      "amount_usd": 0.092
     },
     {
       "symbol": "YMAX",
       "date": "2025-12-17",
-      "amount_usd": 0.1235
+      "amount_usd": 0.124
     },
     {
       "symbol": "GOF",
@@ -2119,37 +2099,37 @@
     {
       "symbol": "YQQQ",
       "date": "2025-12-11",
-      "amount_usd": 0.0538
+      "amount_usd": 0.054
     },
     {
       "symbol": "USOY",
       "date": "2025-12-11",
-      "amount_usd": 0.0714
+      "amount_usd": 0.071
     },
     {
       "symbol": "QDTE",
       "date": "2025-12-11",
-      "amount_usd": 0.202
+      "amount_usd": 0.201943
     },
     {
       "symbol": "NVDY",
       "date": "2025-12-11",
-      "amount_usd": 0.1494
+      "amount_usd": 0.149
     },
     {
       "symbol": "IWMY",
       "date": "2025-12-11",
-      "amount_usd": 0.1189
+      "amount_usd": 0.119
     },
     {
       "symbol": "GOOY",
       "date": "2025-12-11",
-      "amount_usd": 0.1084
+      "amount_usd": 0.108
     },
     {
       "symbol": "YMAX",
       "date": "2025-12-10",
-      "amount_usd": 0.1142
+      "amount_usd": 0.114
     },
     {
       "symbol": "SCHD",
@@ -2159,107 +2139,107 @@
     {
       "symbol": "YQQQ",
       "date": "2025-12-04",
-      "amount_usd": 0.0566
+      "amount_usd": 0.057
     },
     {
       "symbol": "USOY",
       "date": "2025-12-04",
-      "amount_usd": 0.0578
+      "amount_usd": 0.058
     },
     {
       "symbol": "QDTE",
       "date": "2025-12-04",
-      "amount_usd": 0.385
+      "amount_usd": 0.384867
     },
     {
       "symbol": "NVDY",
       "date": "2025-12-04",
-      "amount_usd": 0.1649
+      "amount_usd": 0.165
     },
     {
       "symbol": "IWMY",
       "date": "2025-12-04",
-      "amount_usd": 0.1572
+      "amount_usd": 0.157
     },
     {
       "symbol": "GOOY",
       "date": "2025-12-04",
-      "amount_usd": 0.2508
+      "amount_usd": 0.251
     },
     {
       "symbol": "YMAX",
       "date": "2025-12-03",
-      "amount_usd": 0.0964
+      "amount_usd": 0.096
     },
     {
       "symbol": "YQQQ",
       "date": "2025-11-28",
-      "amount_usd": 0.1139
+      "amount_usd": 0.114
     },
     {
       "symbol": "NVDY",
       "date": "2025-11-28",
-      "amount_usd": 0.1632
+      "amount_usd": 0.163
     },
     {
       "symbol": "GOOY",
       "date": "2025-11-28",
-      "amount_usd": 0.2278
+      "amount_usd": 0.228
     },
     {
       "symbol": "YMAX",
       "date": "2025-11-26",
-      "amount_usd": 0.1012
+      "amount_usd": 0.101
     },
     {
       "symbol": "USOY",
       "date": "2025-11-26",
-      "amount_usd": 0.0711
+      "amount_usd": 0.071
     },
     {
       "symbol": "QDTE",
       "date": "2025-11-26",
-      "amount_usd": 0.234
+      "amount_usd": 0.234049
     },
     {
       "symbol": "IWMY",
       "date": "2025-11-26",
-      "amount_usd": 0.2882
+      "amount_usd": 0.288
     },
     {
       "symbol": "YQQQ",
       "date": "2025-11-20",
-      "amount_usd": 0.0702
+      "amount_usd": 0.07
     },
     {
       "symbol": "USOY",
       "date": "2025-11-20",
-      "amount_usd": 0.0945
+      "amount_usd": 0.095
     },
     {
       "symbol": "QDTE",
       "date": "2025-11-20",
-      "amount_usd": 0.225
+      "amount_usd": 0.224641
     },
     {
       "symbol": "NVDY",
       "date": "2025-11-20",
-      "amount_usd": 0.1497
+      "amount_usd": 0.15
     },
     {
       "symbol": "IWMY",
       "date": "2025-11-20",
-      "amount_usd": 0.1585
+      "amount_usd": 0.159
     },
     {
       "symbol": "GOOY",
       "date": "2025-11-20",
-      "amount_usd": 0.0999
+      "amount_usd": 0.1
     },
     {
       "symbol": "YMAX",
       "date": "2025-11-19",
-      "amount_usd": 0.1301
+      "amount_usd": 0.13
     },
     {
       "symbol": "GOF",
@@ -2274,142 +2254,142 @@
     {
       "symbol": "YQQQ",
       "date": "2025-11-13",
-      "amount_usd": 0.1048
+      "amount_usd": 0.105
     },
     {
       "symbol": "USOY",
       "date": "2025-11-13",
-      "amount_usd": 0.0719
+      "amount_usd": 0.072
     },
     {
       "symbol": "QDTE",
       "date": "2025-11-13",
-      "amount_usd": 0.223
+      "amount_usd": 0.223004
     },
     {
       "symbol": "NVDY",
       "date": "2025-11-13",
-      "amount_usd": 0.1439
+      "amount_usd": 0.144
     },
     {
       "symbol": "IWMY",
       "date": "2025-11-13",
-      "amount_usd": 0.1649
+      "amount_usd": 0.165
     },
     {
       "symbol": "GOOY",
       "date": "2025-11-13",
-      "amount_usd": 0.0939
+      "amount_usd": 0.094
     },
     {
       "symbol": "YMAX",
       "date": "2025-11-12",
-      "amount_usd": 0.1506
+      "amount_usd": 0.151
     },
     {
       "symbol": "YQQQ",
       "date": "2025-11-06",
-      "amount_usd": 0.0496
+      "amount_usd": 0.05
     },
     {
       "symbol": "USOY",
       "date": "2025-11-06",
-      "amount_usd": 0.0719
+      "amount_usd": 0.072
     },
     {
       "symbol": "QDTE",
       "date": "2025-11-06",
-      "amount_usd": 0.205
+      "amount_usd": 0.20466
     },
     {
       "symbol": "NVDY",
       "date": "2025-11-06",
-      "amount_usd": 0.3186
+      "amount_usd": 0.319
     },
     {
       "symbol": "IWMY",
       "date": "2025-11-06",
-      "amount_usd": 0.1648
+      "amount_usd": 0.165
     },
     {
       "symbol": "GOOY",
       "date": "2025-11-06",
-      "amount_usd": 0.2802
+      "amount_usd": 0.28
     },
     {
       "symbol": "YMAX",
       "date": "2025-11-05",
-      "amount_usd": 0.1743
+      "amount_usd": 0.174
     },
     {
       "symbol": "YQQQ",
       "date": "2025-10-30",
-      "amount_usd": 0.0456
+      "amount_usd": 0.046
     },
     {
       "symbol": "USOY",
       "date": "2025-10-30",
-      "amount_usd": 0.0855
+      "amount_usd": 0.086
     },
     {
       "symbol": "QDTE",
       "date": "2025-10-30",
-      "amount_usd": 0.236
+      "amount_usd": 0.235839
     },
     {
       "symbol": "NVDY",
       "date": "2025-10-30",
-      "amount_usd": 0.1824
+      "amount_usd": 0.182
     },
     {
       "symbol": "IWMY",
       "date": "2025-10-30",
-      "amount_usd": 0.1691
+      "amount_usd": 0.169
     },
     {
       "symbol": "GOOY",
       "date": "2025-10-30",
-      "amount_usd": 0.1383
+      "amount_usd": 0.138
     },
     {
       "symbol": "YMAX",
       "date": "2025-10-29",
-      "amount_usd": 0.1939
+      "amount_usd": 0.194
     },
     {
       "symbol": "YQQQ",
       "date": "2025-10-23",
-      "amount_usd": 0.0424
+      "amount_usd": 0.042
     },
     {
       "symbol": "USOY",
       "date": "2025-10-23",
-      "amount_usd": 0.0855
+      "amount_usd": 0.086
     },
     {
       "symbol": "QDTE",
       "date": "2025-10-23",
-      "amount_usd": 0.198
+      "amount_usd": 0.198232
     },
     {
       "symbol": "NVDY",
       "date": "2025-10-23",
-      "amount_usd": 0.1206
+      "amount_usd": 0.121
     },
     {
       "symbol": "IWMY",
       "date": "2025-10-23",
-      "amount_usd": 0.2208
+      "amount_usd": 0.221
     },
     {
       "symbol": "GOOY",
       "date": "2025-10-23",
-      "amount_usd": 0.2096
+      "amount_usd": 0.21
     },
     {
       "symbol": "YMAX",
       "date": "2025-10-22",
-      "amount_usd": 0.1573
+      "amount_usd": 0.157
     },
     {
       "symbol": "TBB",
@@ -2424,32 +2404,32 @@
     {
       "symbol": "USOY",
       "date": "2025-10-16",
-      "amount_usd": 0.0846
+      "amount_usd": 0.085
     },
     {
       "symbol": "QDTE",
       "date": "2025-10-16",
-      "amount_usd": 0.204
+      "amount_usd": 0.20423
     },
     {
       "symbol": "NVDY",
       "date": "2025-10-16",
-      "amount_usd": 0.1094
+      "amount_usd": 0.109
     },
     {
       "symbol": "IWMY",
       "date": "2025-10-16",
-      "amount_usd": 0.2466
+      "amount_usd": 0.247
     },
     {
       "symbol": "GOOY",
       "date": "2025-10-16",
-      "amount_usd": 0.1635
+      "amount_usd": 0.164
     },
     {
       "symbol": "YMAX",
       "date": "2025-10-15",
-      "amount_usd": 0.1743
+      "amount_usd": 0.174
     },
     {
       "symbol": "GOF",
@@ -2469,72 +2449,72 @@
     {
       "symbol": "USOY",
       "date": "2025-10-09",
-      "amount_usd": 0.0901
+      "amount_usd": 0.09
     },
     {
       "symbol": "QDTE",
       "date": "2025-10-09",
-      "amount_usd": 0.204
+      "amount_usd": 0.204112
     },
     {
       "symbol": "NVDY",
       "date": "2025-10-09",
-      "amount_usd": 0.7954
+      "amount_usd": 0.795
     },
     {
       "symbol": "IWMY",
       "date": "2025-10-09",
-      "amount_usd": 0.2311
+      "amount_usd": 0.231
     },
     {
       "symbol": "YMAX",
       "date": "2025-10-02",
-      "amount_usd": 0.1399
+      "amount_usd": 0.14
     },
     {
       "symbol": "USOY",
       "date": "2025-10-02",
-      "amount_usd": 0.0977
+      "amount_usd": 0.098
     },
     {
       "symbol": "QDTE",
       "date": "2025-10-02",
-      "amount_usd": 0.207
+      "amount_usd": 0.207181
     },
     {
       "symbol": "IWMY",
       "date": "2025-10-02",
-      "amount_usd": 0.2284
+      "amount_usd": 0.228
     },
     {
       "symbol": "GOOY",
       "date": "2025-10-02",
-      "amount_usd": 0.6935
+      "amount_usd": 0.694
     },
     {
       "symbol": "YQQQ",
       "date": "2025-09-25",
-      "amount_usd": 0.2114
+      "amount_usd": 0.211
     },
     {
       "symbol": "YMAX",
       "date": "2025-09-25",
-      "amount_usd": 0.0821
+      "amount_usd": 0.082
     },
     {
       "symbol": "USOY",
       "date": "2025-09-25",
-      "amount_usd": 0.0959
+      "amount_usd": 0.096
     },
     {
       "symbol": "QDTE",
       "date": "2025-09-25",
-      "amount_usd": 0.204
+      "amount_usd": 0.203648
     },
     {
       "symbol": "IWMY",
       "date": "2025-09-25",
-      "amount_usd": 0.3615
+      "amount_usd": 0.362
     },
     {
       "symbol": "SCHD",
@@ -2544,22 +2524,22 @@
     {
       "symbol": "YMAX",
       "date": "2025-09-18",
-      "amount_usd": 0.1289
+      "amount_usd": 0.129
     },
     {
       "symbol": "USOY",
       "date": "2025-09-18",
-      "amount_usd": 0.0975
+      "amount_usd": 0.098
     },
     {
       "symbol": "QDTE",
       "date": "2025-09-18",
-      "amount_usd": 0.201
+      "amount_usd": 0.200581
     },
     {
       "symbol": "IWMY",
       "date": "2025-09-18",
-      "amount_usd": 0.2317
+      "amount_usd": 0.232
     },
     {
       "symbol": "GOF",
@@ -2574,32 +2554,32 @@
     {
       "symbol": "YMAX",
       "date": "2025-09-11",
-      "amount_usd": 0.1321
+      "amount_usd": 0.132
     },
     {
       "symbol": "USOY",
       "date": "2025-09-11",
-      "amount_usd": 0.1019
+      "amount_usd": 0.102
     },
     {
       "symbol": "QDTE",
       "date": "2025-09-11",
-      "amount_usd": 0.2
+      "amount_usd": 0.200428
     },
     {
       "symbol": "NVDY",
       "date": "2025-09-11",
-      "amount_usd": 0.6428
+      "amount_usd": 0.643
     },
     {
       "symbol": "IWMY",
       "date": "2025-09-11",
-      "amount_usd": 0.2317
+      "amount_usd": 0.232
     },
     {
       "symbol": "YMAX",
       "date": "2025-09-04",
-      "amount_usd": 0.1094
+      "amount_usd": 0.109
     },
     {
       "symbol": "USOY",
@@ -2609,57 +2589,57 @@
     {
       "symbol": "QDTE",
       "date": "2025-09-04",
-      "amount_usd": 0.286
+      "amount_usd": 0.286047
     },
     {
       "symbol": "IWMY",
       "date": "2025-09-04",
-      "amount_usd": 0.2307
+      "amount_usd": 0.231
     },
     {
       "symbol": "GOOY",
       "date": "2025-09-04",
-      "amount_usd": 0.6942
+      "amount_usd": 0.694
     },
     {
       "symbol": "YQQQ",
       "date": "2025-08-28",
-      "amount_usd": 0.2361
+      "amount_usd": 0.236
     },
     {
       "symbol": "YMAX",
       "date": "2025-08-28",
-      "amount_usd": 0.1372
+      "amount_usd": 0.137
     },
     {
       "symbol": "USOY",
       "date": "2025-08-28",
-      "amount_usd": 0.0933
+      "amount_usd": 0.093
     },
     {
       "symbol": "QDTE",
       "date": "2025-08-28",
-      "amount_usd": 0.204
+      "amount_usd": 0.204493
     },
     {
       "symbol": "IWMY",
       "date": "2025-08-28",
-      "amount_usd": 0.2319
+      "amount_usd": 0.232
     },
     {
       "symbol": "YMAX",
       "date": "2025-08-21",
-      "amount_usd": 0.1622
+      "amount_usd": 0.162
     },
     {
       "symbol": "USOY",
       "date": "2025-08-21",
-      "amount_usd": 0.1096
+      "amount_usd": 0.11
     },
     {
       "symbol": "QDTE",
       "date": "2025-08-21",
-      "amount_usd": 0.239
+      "amount_usd": 0.23925
     },
     {
       "symbol": "IWMY",
@@ -2679,72 +2659,72 @@
     {
       "symbol": "YMAX",
       "date": "2025-08-14",
-      "amount_usd": 0.1102
+      "amount_usd": 0.11
     },
     {
       "symbol": "USOY",
       "date": "2025-08-14",
-      "amount_usd": 0.1407
+      "amount_usd": 0.141
     },
     {
       "symbol": "QDTE",
       "date": "2025-08-14",
-      "amount_usd": 0.233
+      "amount_usd": 0.232944
     },
     {
       "symbol": "NVDY",
       "date": "2025-08-14",
-      "amount_usd": 0.8397
+      "amount_usd": 0.84
     },
     {
       "symbol": "IWMY",
       "date": "2025-08-14",
-      "amount_usd": 0.2314
+      "amount_usd": 0.231
     },
     {
       "symbol": "YMAX",
       "date": "2025-08-07",
-      "amount_usd": 0.1453
+      "amount_usd": 0.145
     },
     {
       "symbol": "USOY",
       "date": "2025-08-07",
-      "amount_usd": 0.1337
+      "amount_usd": 0.134
     },
     {
       "symbol": "QDTE",
       "date": "2025-08-07",
-      "amount_usd": 0.239
+      "amount_usd": 0.238734
     },
     {
       "symbol": "IWMY",
       "date": "2025-08-07",
-      "amount_usd": 0.2288
+      "amount_usd": 0.229
     },
     {
       "symbol": "GOOY",
       "date": "2025-08-07",
-      "amount_usd": 0.4491
+      "amount_usd": 0.449
     },
     {
       "symbol": "YQQQ",
       "date": "2025-07-31",
-      "amount_usd": 0.1794
+      "amount_usd": 0.179
     },
     {
       "symbol": "YMAX",
       "date": "2025-07-31",
-      "amount_usd": 0.1646
+      "amount_usd": 0.165
     },
     {
       "symbol": "USOY",
       "date": "2025-07-31",
-      "amount_usd": 0.1363
+      "amount_usd": 0.136
     },
     {
       "symbol": "QDTE",
       "date": "2025-07-31",
-      "amount_usd": 0.238
+      "amount_usd": 0.2379
     },
     {
       "symbol": "IWMY",
@@ -2754,17 +2734,17 @@
     {
       "symbol": "YMAX",
       "date": "2025-07-24",
-      "amount_usd": 0.1838
+      "amount_usd": 0.184
     },
     {
       "symbol": "USOY",
       "date": "2025-07-24",
-      "amount_usd": 0.0986
+      "amount_usd": 0.099
     },
     {
       "symbol": "QDTE",
       "date": "2025-07-24",
-      "amount_usd": 0.237
+      "amount_usd": 0.236679
     },
     {
       "symbol": "IWMY",
@@ -2774,12 +2754,12 @@
     {
       "symbol": "YMAX",
       "date": "2025-07-17",
-      "amount_usd": 0.1041
+      "amount_usd": 0.104
     },
     {
       "symbol": "USOY",
       "date": "2025-07-17",
-      "amount_usd": 0.1603
+      "amount_usd": 0.16
     },
     {
       "symbol": "TBB",
@@ -2789,17 +2769,17 @@
     {
       "symbol": "QDTE",
       "date": "2025-07-17",
-      "amount_usd": 0.239
+      "amount_usd": 0.238737
     },
     {
       "symbol": "NVDY",
       "date": "2025-07-17",
-      "amount_usd": 1.0285
+      "amount_usd": 1.029
     },
     {
       "symbol": "IWMY",
       "date": "2025-07-17",
-      "amount_usd": 0.2402
+      "amount_usd": 0.24
     },
     {
       "symbol": "GOF",
@@ -2814,7 +2794,7 @@
     {
       "symbol": "YMAX",
       "date": "2025-07-10",
-      "amount_usd": 0.1347
+      "amount_usd": 0.135
     },
     {
       "symbol": "USOY",
@@ -2824,62 +2804,62 @@
     {
       "symbol": "QDTE",
       "date": "2025-07-10",
-      "amount_usd": 0.237
+      "amount_usd": 0.237135
     },
     {
       "symbol": "IWMY",
       "date": "2025-07-10",
-      "amount_usd": 0.2438
+      "amount_usd": 0.244
     },
     {
       "symbol": "GOOY",
       "date": "2025-07-10",
-      "amount_usd": 0.3077
+      "amount_usd": 0.308
     },
     {
       "symbol": "YQQQ",
       "date": "2025-07-03",
-      "amount_usd": 0.2338
+      "amount_usd": 0.234
     },
     {
       "symbol": "YMAX",
       "date": "2025-07-03",
-      "amount_usd": 0.1574
+      "amount_usd": 0.157
     },
     {
       "symbol": "USOY",
       "date": "2025-07-03",
-      "amount_usd": 0.1397
+      "amount_usd": 0.14
     },
     {
       "symbol": "IWMY",
       "date": "2025-07-03",
-      "amount_usd": 0.2405
+      "amount_usd": 0.241
     },
     {
       "symbol": "QDTE",
       "date": "2025-07-02",
-      "amount_usd": 0.229
+      "amount_usd": 0.228961
     },
     {
       "symbol": "YMAX",
       "date": "2025-06-26",
-      "amount_usd": 0.1548
+      "amount_usd": 0.155
     },
     {
       "symbol": "USOY",
       "date": "2025-06-26",
-      "amount_usd": 0.1999
+      "amount_usd": 0.2
     },
     {
       "symbol": "QDTE",
       "date": "2025-06-26",
-      "amount_usd": 0.247
+      "amount_usd": 0.24664
     },
     {
       "symbol": "IWMY",
       "date": "2025-06-26",
-      "amount_usd": 0.2398
+      "amount_usd": 0.24
     },
     {
       "symbol": "SCHD",
@@ -2889,27 +2869,27 @@
     {
       "symbol": "YMAX",
       "date": "2025-06-20",
-      "amount_usd": 0.1424
+      "amount_usd": 0.142
     },
     {
       "symbol": "NVDY",
       "date": "2025-06-20",
-      "amount_usd": 0.6721
+      "amount_usd": 0.672
     },
     {
       "symbol": "USOY",
       "date": "2025-06-18",
-      "amount_usd": 0.1461
+      "amount_usd": 0.146
     },
     {
       "symbol": "QDTE",
       "date": "2025-06-18",
-      "amount_usd": 0.205
+      "amount_usd": 0.204734
     },
     {
       "symbol": "IWMY",
       "date": "2025-06-18",
-      "amount_usd": 0.2381
+      "amount_usd": 0.238
     },
     {
       "symbol": "CLM",
@@ -2924,22 +2904,22 @@
     {
       "symbol": "YMAX",
       "date": "2025-06-12",
-      "amount_usd": 0.1803
+      "amount_usd": 0.18
     },
     {
       "symbol": "QDTE",
       "date": "2025-06-12",
-      "amount_usd": 0.146
+      "amount_usd": 0.145807
     },
     {
       "symbol": "IWMY",
       "date": "2025-06-12",
-      "amount_usd": 0.2414
+      "amount_usd": 0.241
     },
     {
       "symbol": "GOOY",
       "date": "2025-06-12",
-      "amount_usd": 0.3978
+      "amount_usd": 0.398
     },
     {
       "symbol": "YQQQ",
@@ -2949,37 +2929,37 @@
     {
       "symbol": "YMAX",
       "date": "2025-06-05",
-      "amount_usd": 0.1721
+      "amount_usd": 0.172
     },
     {
       "symbol": "QDTE",
       "date": "2025-06-05",
-      "amount_usd": 0.208
+      "amount_usd": 0.207747
     },
     {
       "symbol": "IWMY",
       "date": "2025-06-05",
-      "amount_usd": 0.2379
+      "amount_usd": 0.238
     },
     {
       "symbol": "USOY",
       "date": "2025-06-02",
-      "amount_usd": 0.7695
+      "amount_usd": 0.77
     },
     {
       "symbol": "YMAX",
       "date": "2025-05-29",
-      "amount_usd": 0.2149
+      "amount_usd": 0.215
     },
     {
       "symbol": "QDTE",
       "date": "2025-05-29",
-      "amount_usd": 0.215
+      "amount_usd": 0.214958
     },
     {
       "symbol": "IWMY",
       "date": "2025-05-29",
-      "amount_usd": 0.2377
+      "amount_usd": 0.238
     },
     {
       "symbol": "YMAX",
@@ -2989,17 +2969,17 @@
     {
       "symbol": "QDTE",
       "date": "2025-05-22",
-      "amount_usd": 0.172
+      "amount_usd": 0.172146
     },
     {
       "symbol": "NVDY",
       "date": "2025-05-22",
-      "amount_usd": 1.6276
+      "amount_usd": 1.628
     },
     {
       "symbol": "IWMY",
       "date": "2025-05-22",
-      "amount_usd": 0.2456
+      "amount_usd": 0.246
     },
     {
       "symbol": "YMAX",
@@ -3009,17 +2989,17 @@
     {
       "symbol": "QDTE",
       "date": "2025-05-15",
-      "amount_usd": 0.18
+      "amount_usd": 0.179609
     },
     {
       "symbol": "IWMY",
       "date": "2025-05-15",
-      "amount_usd": 0.2413
+      "amount_usd": 0.241
     },
     {
       "symbol": "GOOY",
       "date": "2025-05-15",
-      "amount_usd": 0.3449
+      "amount_usd": 0.345
     },
     {
       "symbol": "GOF",
@@ -3034,37 +3014,37 @@
     {
       "symbol": "YQQQ",
       "date": "2025-05-08",
-      "amount_usd": 0.4357
+      "amount_usd": 0.436
     },
     {
       "symbol": "YMAX",
       "date": "2025-05-08",
-      "amount_usd": 0.1679
+      "amount_usd": 0.168
     },
     {
       "symbol": "QDTE",
       "date": "2025-05-08",
-      "amount_usd": 0.308
+      "amount_usd": 0.307516
     },
     {
       "symbol": "IWMY",
       "date": "2025-05-08",
-      "amount_usd": 0.2422
+      "amount_usd": 0.242
     },
     {
       "symbol": "YMAX",
       "date": "2025-05-01",
-      "amount_usd": 0.1744
+      "amount_usd": 0.174
     },
     {
       "symbol": "USOY",
       "date": "2025-05-01",
-      "amount_usd": 0.5385
+      "amount_usd": 0.539
     },
     {
       "symbol": "QDTE",
       "date": "2025-05-01",
-      "amount_usd": 0.218
+      "amount_usd": 0.218172
     },
     {
       "symbol": "IWMY",
@@ -3074,37 +3054,37 @@
     {
       "symbol": "YMAX",
       "date": "2025-04-24",
-      "amount_usd": 0.1367
+      "amount_usd": 0.137
     },
     {
       "symbol": "QDTE",
       "date": "2025-04-24",
-      "amount_usd": 0.24
+      "amount_usd": 0.239917
     },
     {
       "symbol": "NVDY",
       "date": "2025-04-24",
-      "amount_usd": 0.6734
+      "amount_usd": 0.673
     },
     {
       "symbol": "IWMY",
       "date": "2025-04-24",
-      "amount_usd": 0.3373
+      "amount_usd": 0.337
     },
     {
       "symbol": "YMAX",
       "date": "2025-04-17",
-      "amount_usd": 0.1334
+      "amount_usd": 0.133
     },
     {
       "symbol": "IWMY",
       "date": "2025-04-17",
-      "amount_usd": 0.3309
+      "amount_usd": 0.331
     },
     {
       "symbol": "GOOY",
       "date": "2025-04-17",
-      "amount_usd": 0.3729
+      "amount_usd": 0.373
     },
     {
       "symbol": "TBB",
@@ -3114,7 +3094,7 @@
     {
       "symbol": "QDTE",
       "date": "2025-04-16",
-      "amount_usd": 0.209
+      "amount_usd": 0.209337
     },
     {
       "symbol": "GOF",
@@ -3129,62 +3109,62 @@
     {
       "symbol": "YQQQ",
       "date": "2025-04-10",
-      "amount_usd": 0.4437
+      "amount_usd": 0.444
     },
     {
       "symbol": "YMAX",
       "date": "2025-04-10",
-      "amount_usd": 0.1289
+      "amount_usd": 0.129
     },
     {
       "symbol": "QDTE",
       "date": "2025-04-10",
-      "amount_usd": 0.18
+      "amount_usd": 0.179537
     },
     {
       "symbol": "IWMY",
       "date": "2025-04-10",
-      "amount_usd": 0.2797
+      "amount_usd": 0.28
     },
     {
       "symbol": "YMAX",
       "date": "2025-04-03",
-      "amount_usd": 0.1781
+      "amount_usd": 0.178
     },
     {
       "symbol": "QDTE",
       "date": "2025-04-03",
-      "amount_usd": 0.25
+      "amount_usd": 0.250455
     },
     {
       "symbol": "IWMY",
       "date": "2025-04-03",
-      "amount_usd": 0.3098
+      "amount_usd": 0.31
     },
     {
       "symbol": "USOY",
       "date": "2025-04-01",
-      "amount_usd": 0.8045
+      "amount_usd": 0.805
     },
     {
       "symbol": "YMAX",
       "date": "2025-03-27",
-      "amount_usd": 0.1315
+      "amount_usd": 0.132
     },
     {
       "symbol": "QDTE",
       "date": "2025-03-27",
-      "amount_usd": 0.236
+      "amount_usd": 0.236134
     },
     {
       "symbol": "NVDY",
       "date": "2025-03-27",
-      "amount_usd": 0.7874
+      "amount_usd": 0.787
     },
     {
       "symbol": "IWMY",
       "date": "2025-03-27",
-      "amount_usd": 0.3212
+      "amount_usd": 0.321
     },
     {
       "symbol": "SCHD",
@@ -3194,22 +3174,22 @@
     {
       "symbol": "YMAX",
       "date": "2025-03-20",
-      "amount_usd": 0.1526
+      "amount_usd": 0.153
     },
     {
       "symbol": "QDTE",
       "date": "2025-03-20",
-      "amount_usd": 0.277
+      "amount_usd": 0.277205
     },
     {
       "symbol": "IWMY",
       "date": "2025-03-20",
-      "amount_usd": 0.3212
+      "amount_usd": 0.321
     },
     {
       "symbol": "GOOY",
       "date": "2025-03-20",
-      "amount_usd": 0.3284
+      "amount_usd": 0.328
     },
     {
       "symbol": "GOF",
@@ -3224,37 +3204,37 @@
     {
       "symbol": "YQQQ",
       "date": "2025-03-13",
-      "amount_usd": 0.4483
+      "amount_usd": 0.448
     },
     {
       "symbol": "YMAX",
       "date": "2025-03-13",
-      "amount_usd": 0.1002
+      "amount_usd": 0.1
     },
     {
       "symbol": "QDTE",
       "date": "2025-03-13",
-      "amount_usd": 0.233
+      "amount_usd": 0.233161
     },
     {
       "symbol": "IWMY",
       "date": "2025-03-13",
-      "amount_usd": 0.3287
+      "amount_usd": 0.329
     },
     {
       "symbol": "YMAX",
       "date": "2025-03-06",
-      "amount_usd": 0.2405
+      "amount_usd": 0.241
     },
     {
       "symbol": "QDTE",
       "date": "2025-03-06",
-      "amount_usd": 0.151
+      "amount_usd": 0.151438
     },
     {
       "symbol": "IWMY",
       "date": "2025-03-06",
-      "amount_usd": 0.2826
+      "amount_usd": 0.283
     },
     {
       "symbol": "USOY",
@@ -3264,42 +3244,42 @@
     {
       "symbol": "YMAX",
       "date": "2025-02-27",
-      "amount_usd": 0.1327
+      "amount_usd": 0.133
     },
     {
       "symbol": "QDTE",
       "date": "2025-02-27",
-      "amount_usd": 0.26
+      "amount_usd": 0.259556
     },
     {
       "symbol": "NVDY",
       "date": "2025-02-27",
-      "amount_usd": 1.6118
+      "amount_usd": 1.612
     },
     {
       "symbol": "IWMY",
       "date": "2025-02-27",
-      "amount_usd": 0.2573
+      "amount_usd": 0.257
     },
     {
       "symbol": "YMAX",
       "date": "2025-02-20",
-      "amount_usd": 0.1852
+      "amount_usd": 0.185
     },
     {
       "symbol": "QDTE",
       "date": "2025-02-20",
-      "amount_usd": 0.246
+      "amount_usd": 0.246262
     },
     {
       "symbol": "IWMY",
       "date": "2025-02-20",
-      "amount_usd": 0.2687
+      "amount_usd": 0.269
     },
     {
       "symbol": "GOOY",
       "date": "2025-02-20",
-      "amount_usd": 0.3877
+      "amount_usd": 0.388
     },
     {
       "symbol": "GOF",
@@ -3314,17 +3294,17 @@
     {
       "symbol": "YQQQ",
       "date": "2025-02-13",
-      "amount_usd": 0.2498
+      "amount_usd": 0.25
     },
     {
       "symbol": "YMAX",
       "date": "2025-02-13",
-      "amount_usd": 0.1503
+      "amount_usd": 0.15
     },
     {
       "symbol": "QDTE",
       "date": "2025-02-13",
-      "amount_usd": 0.251
+      "amount_usd": 0.250935
     },
     {
       "symbol": "IWMY",
@@ -3334,42 +3314,42 @@
     {
       "symbol": "YMAX",
       "date": "2025-02-06",
-      "amount_usd": 0.1944
+      "amount_usd": 0.194
     },
     {
       "symbol": "QDTE",
       "date": "2025-02-06",
-      "amount_usd": 0.231
+      "amount_usd": 0.231345
     },
     {
       "symbol": "IWMY",
       "date": "2025-02-06",
-      "amount_usd": 0.3013
+      "amount_usd": 0.301
     },
     {
       "symbol": "USOY",
       "date": "2025-02-03",
-      "amount_usd": 1.0071
+      "amount_usd": 1.007
     },
     {
       "symbol": "YMAX",
       "date": "2025-01-30",
-      "amount_usd": 0.1469
+      "amount_usd": 0.147
     },
     {
       "symbol": "QDTE",
       "date": "2025-01-30",
-      "amount_usd": 0.188
+      "amount_usd": 0.188007
     },
     {
       "symbol": "NVDY",
       "date": "2025-01-30",
-      "amount_usd": 0.8294
+      "amount_usd": 0.829
     },
     {
       "symbol": "IWMY",
       "date": "2025-01-30",
-      "amount_usd": 0.1035
+      "amount_usd": 0.104
     },
     {
       "symbol": "YMAX",
@@ -3379,17 +3359,17 @@
     {
       "symbol": "QDTE",
       "date": "2025-01-23",
-      "amount_usd": 0.246
+      "amount_usd": 0.24603
     },
     {
       "symbol": "IWMY",
       "date": "2025-01-23",
-      "amount_usd": 0.3018
+      "amount_usd": 0.302
     },
     {
       "symbol": "GOOY",
       "date": "2025-01-23",
-      "amount_usd": 0.3324
+      "amount_usd": 0.332
     },
     {
       "symbol": "TBB",
@@ -3399,22 +3379,22 @@
     {
       "symbol": "YQQQ",
       "date": "2025-01-16",
-      "amount_usd": 0.3873
+      "amount_usd": 0.387
     },
     {
       "symbol": "YMAX",
       "date": "2025-01-16",
-      "amount_usd": 0.1118
+      "amount_usd": 0.112
     },
     {
       "symbol": "QDTE",
       "date": "2025-01-16",
-      "amount_usd": 0.337
+      "amount_usd": 0.336502
     },
     {
       "symbol": "IWMY",
       "date": "2025-01-16",
-      "amount_usd": 0.2936
+      "amount_usd": 0.294
     },
     {
       "symbol": "GOF",
@@ -3429,67 +3409,67 @@
     {
       "symbol": "YMAX",
       "date": "2025-01-08",
-      "amount_usd": 0.1395
+      "amount_usd": 0.14
     },
     {
       "symbol": "QDTE",
       "date": "2025-01-08",
-      "amount_usd": 0.183
+      "amount_usd": 0.182772
     },
     {
       "symbol": "IWMY",
       "date": "2025-01-08",
-      "amount_usd": 0.3027
+      "amount_usd": 0.303
     },
     {
       "symbol": "YMAX",
       "date": "2025-01-03",
-      "amount_usd": 0.1807
+      "amount_usd": 0.181
     },
     {
       "symbol": "NVDY",
       "date": "2025-01-03",
-      "amount_usd": 0.8983
+      "amount_usd": 0.898
     },
     {
       "symbol": "QDTE",
       "date": "2025-01-02",
-      "amount_usd": 0.298
+      "amount_usd": 0.298366
     },
     {
       "symbol": "USOY",
       "date": "2024-12-31",
-      "amount_usd": 0.7898
+      "amount_usd": 0.79
     },
     {
       "symbol": "IWMY",
       "date": "2024-12-31",
-      "amount_usd": 0.3037
+      "amount_usd": 0.304
     },
     {
       "symbol": "YMAX",
       "date": "2024-12-27",
-      "amount_usd": 0.2448
+      "amount_usd": 0.245
     },
     {
       "symbol": "GOOY",
       "date": "2024-12-27",
-      "amount_usd": 0.6332
+      "amount_usd": 0.633
     },
     {
       "symbol": "QDTE",
       "date": "2024-12-26",
-      "amount_usd": 0.804
+      "amount_usd": 0.803885
     },
     {
       "symbol": "IWMY",
       "date": "2024-12-26",
-      "amount_usd": 0.2581
+      "amount_usd": 0.258
     },
     {
       "symbol": "YQQQ",
       "date": "2024-12-19",
-      "amount_usd": 0.2742
+      "amount_usd": 0.274
     },
     {
       "symbol": "YMAX",
@@ -3499,12 +3479,12 @@
     {
       "symbol": "QDTE",
       "date": "2024-12-19",
-      "amount_usd": 0.87
+      "amount_usd": 0.869508
     },
     {
       "symbol": "IWMY",
       "date": "2024-12-19",
-      "amount_usd": 0.2698
+      "amount_usd": 0.27
     },
     {
       "symbol": "CLM",
@@ -3519,17 +3499,17 @@
     {
       "symbol": "YMAX",
       "date": "2024-12-12",
-      "amount_usd": 0.1226
+      "amount_usd": 0.123
     },
     {
       "symbol": "QDTE",
       "date": "2024-12-12",
-      "amount_usd": 0.165
+      "amount_usd": 0.164597
     },
     {
       "symbol": "IWMY",
       "date": "2024-12-12",
-      "amount_usd": 0.3246
+      "amount_usd": 0.325
     },
     {
       "symbol": "SCHD",
@@ -3539,17 +3519,17 @@
     {
       "symbol": "YMAX",
       "date": "2024-12-05",
-      "amount_usd": 0.2377
+      "amount_usd": 0.238
     },
     {
       "symbol": "QDTE",
       "date": "2024-12-05",
-      "amount_usd": 0.236
+      "amount_usd": 0.235937
     },
     {
       "symbol": "NVDY",
       "date": "2024-12-05",
-      "amount_usd": 1.1851
+      "amount_usd": 1.185
     },
     {
       "symbol": "IWMY",
@@ -3559,22 +3539,22 @@
     {
       "symbol": "USOY",
       "date": "2024-12-02",
-      "amount_usd": 0.8704
+      "amount_usd": 0.87
     },
     {
       "symbol": "YMAX",
       "date": "2024-11-29",
-      "amount_usd": 0.3056
+      "amount_usd": 0.306
     },
     {
       "symbol": "GOOY",
       "date": "2024-11-29",
-      "amount_usd": 0.2848
+      "amount_usd": 0.285
     },
     {
       "symbol": "QDTE",
       "date": "2024-11-27",
-      "amount_usd": 0.221
+      "amount_usd": 0.221139
     },
     {
       "symbol": "IWMY",
@@ -3584,22 +3564,22 @@
     {
       "symbol": "YQQQ",
       "date": "2024-11-21",
-      "amount_usd": 0.3272
+      "amount_usd": 0.327
     },
     {
       "symbol": "YMAX",
       "date": "2024-11-21",
-      "amount_usd": 0.2441
+      "amount_usd": 0.244
     },
     {
       "symbol": "QDTE",
       "date": "2024-11-21",
-      "amount_usd": 0.252
+      "amount_usd": 0.252349
     },
     {
       "symbol": "IWMY",
       "date": "2024-11-21",
-      "amount_usd": 0.3222
+      "amount_usd": 0.322
     },
     {
       "symbol": "GOF",
@@ -3614,62 +3594,62 @@
     {
       "symbol": "YMAX",
       "date": "2024-11-14",
-      "amount_usd": 0.1523
+      "amount_usd": 0.152
     },
     {
       "symbol": "QDTE",
       "date": "2024-11-14",
-      "amount_usd": 0.253
+      "amount_usd": 0.252937
     },
     {
       "symbol": "IWMY",
       "date": "2024-11-14",
-      "amount_usd": 0.4236
+      "amount_usd": 0.424
     },
     {
       "symbol": "YMAX",
       "date": "2024-11-07",
-      "amount_usd": 0.1199
+      "amount_usd": 0.12
     },
     {
       "symbol": "QDTE",
       "date": "2024-11-07",
-      "amount_usd": 0.265
+      "amount_usd": 0.264636
     },
     {
       "symbol": "NVDY",
       "date": "2024-11-07",
-      "amount_usd": 1.0228
+      "amount_usd": 1.023
     },
     {
       "symbol": "IWMY",
       "date": "2024-11-07",
-      "amount_usd": 0.3292
+      "amount_usd": 0.329
     },
     {
       "symbol": "USOY",
       "date": "2024-11-01",
-      "amount_usd": 0.7833
+      "amount_usd": 0.783
     },
     {
       "symbol": "YMAX",
       "date": "2024-10-31",
-      "amount_usd": 0.2247
+      "amount_usd": 0.225
     },
     {
       "symbol": "QDTE",
       "date": "2024-10-31",
-      "amount_usd": 0.205
+      "amount_usd": 0.204827
     },
     {
       "symbol": "IWMY",
       "date": "2024-10-31",
-      "amount_usd": 0.3165
+      "amount_usd": 0.317
     },
     {
       "symbol": "GOOY",
       "date": "2024-10-31",
-      "amount_usd": 0.3771
+      "amount_usd": 0.377
     },
     {
       "symbol": "YQQQ",
@@ -3679,22 +3659,22 @@
     {
       "symbol": "YMAX",
       "date": "2024-10-24",
-      "amount_usd": 0.2268
+      "amount_usd": 0.227
     },
     {
       "symbol": "QDTE",
       "date": "2024-10-24",
-      "amount_usd": 0.208
+      "amount_usd": 0.208127
     },
     {
       "symbol": "IWMY",
       "date": "2024-10-24",
-      "amount_usd": 0.3079
+      "amount_usd": 0.308
     },
     {
       "symbol": "YMAX",
       "date": "2024-10-17",
-      "amount_usd": 0.1747
+      "amount_usd": 0.175
     },
     {
       "symbol": "TBB",
@@ -3704,12 +3684,7 @@
     {
       "symbol": "QDTE",
       "date": "2024-10-17",
-      "amount_usd": 0.318
-    },
-    {
-      "symbol": "IWMY",
-      "date": "2024-10-17",
-      "amount_usd": 0.345
+      "amount_usd": 0.318116
     },
     {
       "symbol": "GOF",
@@ -3724,47 +3699,47 @@
     {
       "symbol": "YMAX",
       "date": "2024-10-10",
-      "amount_usd": 0.2044
+      "amount_usd": 0.204
     },
     {
       "symbol": "QDTE",
       "date": "2024-10-10",
-      "amount_usd": 0.27
+      "amount_usd": 0.269579
     },
     {
       "symbol": "NVDY",
       "date": "2024-10-10",
-      "amount_usd": 1.0999
+      "amount_usd": 1.1
     },
     {
       "symbol": "IWMY",
       "date": "2024-10-10",
-      "amount_usd": 0.4201
+      "amount_usd": 0.42
     },
     {
       "symbol": "YMAX",
       "date": "2024-10-03",
-      "amount_usd": 0.2076
+      "amount_usd": 0.208
     },
     {
       "symbol": "QDTE",
       "date": "2024-10-03",
-      "amount_usd": 0.218
+      "amount_usd": 0.217625
     },
     {
       "symbol": "GOOY",
       "date": "2024-10-03",
-      "amount_usd": 0.2554
+      "amount_usd": 0.255
     },
     {
       "symbol": "USOY",
       "date": "2024-10-01",
-      "amount_usd": 0.6106
+      "amount_usd": 0.611
     },
     {
       "symbol": "IWMY",
       "date": "2024-10-01",
-      "amount_usd": 2.2389
+      "amount_usd": 2.239
     },
     {
       "symbol": "YMAX",
@@ -3774,7 +3749,7 @@
     {
       "symbol": "QDTE",
       "date": "2024-09-26",
-      "amount_usd": 0.257
+      "amount_usd": 0.256747
     },
     {
       "symbol": "SCHD",
@@ -3789,7 +3764,7 @@
     {
       "symbol": "QDTE",
       "date": "2024-09-19",
-      "amount_usd": 0.195
+      "amount_usd": 0.195328
     },
     {
       "symbol": "CLM",
@@ -3804,57 +3779,57 @@
     {
       "symbol": "QDTE",
       "date": "2024-09-12",
-      "amount_usd": 0.446
+      "amount_usd": 0.445588
     },
     {
       "symbol": "YQQQ",
       "date": "2024-09-06",
-      "amount_usd": 0.4231
+      "amount_usd": 0.423
     },
     {
       "symbol": "NVDY",
       "date": "2024-09-06",
-      "amount_usd": 1.3548
+      "amount_usd": 1.355
     },
     {
       "symbol": "GOOY",
       "date": "2024-09-06",
-      "amount_usd": 0.3577
+      "amount_usd": 0.358
     },
     {
       "symbol": "QDTE",
       "date": "2024-09-05",
-      "amount_usd": 0.329
+      "amount_usd": 0.329389
     },
     {
       "symbol": "USOY",
       "date": "2024-09-03",
-      "amount_usd": 1.0558
+      "amount_usd": 1.056
     },
     {
       "symbol": "IWMY",
       "date": "2024-09-03",
-      "amount_usd": 3.6715
+      "amount_usd": 3.672
     },
     {
       "symbol": "QDTE",
       "date": "2024-08-29",
-      "amount_usd": 0.313
+      "amount_usd": 0.312576
     },
     {
       "symbol": "QDTE",
       "date": "2024-08-22",
-      "amount_usd": 0.476
+      "amount_usd": 0.475843
     },
     {
       "symbol": "YMAX",
       "date": "2024-08-15",
-      "amount_usd": 0.5912
+      "amount_usd": 0.591
     },
     {
       "symbol": "QDTE",
       "date": "2024-08-15",
-      "amount_usd": 0.476
+      "amount_usd": 0.476485
     },
     {
       "symbol": "GOF",
@@ -3869,22 +3844,22 @@
     {
       "symbol": "QDTE",
       "date": "2024-08-08",
-      "amount_usd": 0.514
+      "amount_usd": 0.514208
     },
     {
       "symbol": "NVDY",
       "date": "2024-08-07",
-      "amount_usd": 1.2512
+      "amount_usd": 1.251
     },
     {
       "symbol": "GOOY",
       "date": "2024-08-07",
-      "amount_usd": 0.4993
+      "amount_usd": 0.499
     },
     {
       "symbol": "QDTE",
       "date": "2024-08-01",
-      "amount_usd": 0.569
+      "amount_usd": 0.568635
     },
     {
       "symbol": "USOY",
@@ -3894,22 +3869,22 @@
     {
       "symbol": "IWMY",
       "date": "2024-07-31",
-      "amount_usd": 0.8807
+      "amount_usd": 2.643
     },
     {
       "symbol": "QDTE",
       "date": "2024-07-25",
-      "amount_usd": 0.354
+      "amount_usd": 0.354109
     },
     {
       "symbol": "QDTE",
       "date": "2024-07-18",
-      "amount_usd": 0.31
+      "amount_usd": 0.310109
     },
     {
       "symbol": "YMAX",
       "date": "2024-07-17",
-      "amount_usd": 0.6516
+      "amount_usd": 0.652
     },
     {
       "symbol": "TBB",
@@ -3929,37 +3904,37 @@
     {
       "symbol": "QDTE",
       "date": "2024-07-11",
-      "amount_usd": 0.346
+      "amount_usd": 0.346492
     },
     {
       "symbol": "NVDY",
       "date": "2024-07-05",
-      "amount_usd": 2.4707
+      "amount_usd": 2.471
     },
     {
       "symbol": "GOOY",
       "date": "2024-07-05",
-      "amount_usd": 0.4679
+      "amount_usd": 0.468
     },
     {
       "symbol": "QDTE",
       "date": "2024-07-03",
-      "amount_usd": 0.197
+      "amount_usd": 0.197169
     },
     {
       "symbol": "USOY",
       "date": "2024-07-01",
-      "amount_usd": 1.2365
+      "amount_usd": 1.237
     },
     {
       "symbol": "IWMY",
       "date": "2024-07-01",
-      "amount_usd": 0.6983
+      "amount_usd": 2.094
     },
     {
       "symbol": "QDTE",
       "date": "2024-06-27",
-      "amount_usd": 0.355
+      "amount_usd": 0.354811
     },
     {
       "symbol": "SCHD",
@@ -3969,7 +3944,7 @@
     {
       "symbol": "QDTE",
       "date": "2024-06-20",
-      "amount_usd": 0.298
+      "amount_usd": 0.29751
     },
     {
       "symbol": "YMAX",
@@ -3989,12 +3964,12 @@
     {
       "symbol": "QDTE",
       "date": "2024-06-13",
-      "amount_usd": 0.234
+      "amount_usd": 0.234412
     },
     {
       "symbol": "QDTE",
       "date": "2024-06-06",
-      "amount_usd": 0.143
+      "amount_usd": 0.142601
     },
     {
       "symbol": "NVDY",
@@ -4004,37 +3979,37 @@
     {
       "symbol": "GOOY",
       "date": "2024-06-06",
-      "amount_usd": 0.6858
+      "amount_usd": 0.686
     },
     {
       "symbol": "USOY",
       "date": "2024-06-03",
-      "amount_usd": 0.7164
+      "amount_usd": 0.716
     },
     {
       "symbol": "IWMY",
       "date": "2024-06-03",
-      "amount_usd": 0.91
+      "amount_usd": 2.73
     },
     {
       "symbol": "QDTE",
       "date": "2024-05-30",
-      "amount_usd": 0.212
+      "amount_usd": 0.212079
     },
     {
       "symbol": "QDTE",
       "date": "2024-05-22",
-      "amount_usd": 0.212
+      "amount_usd": 0.212041
     },
     {
       "symbol": "YMAX",
       "date": "2024-05-15",
-      "amount_usd": 0.7317
+      "amount_usd": 0.732
     },
     {
       "symbol": "QDTE",
       "date": "2024-05-15",
-      "amount_usd": 0.375
+      "amount_usd": 0.374705
     },
     {
       "symbol": "GOF",
@@ -4049,42 +4024,42 @@
     {
       "symbol": "QDTE",
       "date": "2024-05-08",
-      "amount_usd": 0.311
+      "amount_usd": 0.311116
     },
     {
       "symbol": "NVDY",
       "date": "2024-05-06",
-      "amount_usd": 1.1988
+      "amount_usd": 1.199
     },
     {
       "symbol": "GOOY",
       "date": "2024-05-06",
-      "amount_usd": 0.6677
+      "amount_usd": 0.668
     },
     {
       "symbol": "QDTE",
       "date": "2024-05-01",
-      "amount_usd": 0.252
+      "amount_usd": 0.251747
     },
     {
       "symbol": "IWMY",
       "date": "2024-05-01",
-      "amount_usd": 1.41
+      "amount_usd": 4.23
     },
     {
       "symbol": "QDTE",
       "date": "2024-04-24",
-      "amount_usd": 0.334
+      "amount_usd": 0.333596
     },
     {
       "symbol": "YMAX",
       "date": "2024-04-17",
-      "amount_usd": 0.6318
+      "amount_usd": 0.632
     },
     {
       "symbol": "QDTE",
       "date": "2024-04-17",
-      "amount_usd": 0.267
+      "amount_usd": 0.267139
     },
     {
       "symbol": "TBB",
@@ -4104,32 +4079,32 @@
     {
       "symbol": "QDTE",
       "date": "2024-04-10",
-      "amount_usd": 0.091
+      "amount_usd": 0.090284
     },
     {
       "symbol": "NVDY",
       "date": "2024-04-04",
-      "amount_usd": 2.6083
+      "amount_usd": 2.608
     },
     {
       "symbol": "GOOY",
       "date": "2024-04-04",
-      "amount_usd": 0.3099
+      "amount_usd": 0.31
     },
     {
       "symbol": "QDTE",
       "date": "2024-04-03",
-      "amount_usd": 0.332
+      "amount_usd": 0.331899
     },
     {
       "symbol": "IWMY",
       "date": "2024-04-01",
-      "amount_usd": 1.07
+      "amount_usd": 3.21
     },
     {
       "symbol": "QDTE",
       "date": "2024-03-26",
-      "amount_usd": 0.364
+      "amount_usd": 0.364273
     },
     {
       "symbol": "SCHD",
@@ -4154,22 +4129,22 @@
     {
       "symbol": "NVDY",
       "date": "2024-03-06",
-      "amount_usd": 2.6219
+      "amount_usd": 2.622
     },
     {
       "symbol": "GOOY",
       "date": "2024-03-06",
-      "amount_usd": 0.2554
+      "amount_usd": 0.255
     },
     {
       "symbol": "IWMY",
       "date": "2024-03-01",
-      "amount_usd": 1.1
+      "amount_usd": 3.3
     },
     {
       "symbol": "YMAX",
       "date": "2024-02-15",
-      "amount_usd": 0.5339
+      "amount_usd": 0.534
     },
     {
       "symbol": "GOF",
@@ -4184,17 +4159,17 @@
     {
       "symbol": "NVDY",
       "date": "2024-02-07",
-      "amount_usd": 1.5304
+      "amount_usd": 1.53
     },
     {
       "symbol": "GOOY",
       "date": "2024-02-07",
-      "amount_usd": 0.4212
+      "amount_usd": 0.421
     },
     {
       "symbol": "IWMY",
       "date": "2024-02-01",
-      "amount_usd": 1.29
+      "amount_usd": 3.87
     },
     {
       "symbol": "TBB",
@@ -4219,12 +4194,12 @@
     {
       "symbol": "GOOY",
       "date": "2024-01-05",
-      "amount_usd": 0.2298
+      "amount_usd": 0.23
     },
     {
       "symbol": "IWMY",
       "date": "2023-12-28",
-      "amount_usd": 1.0
+      "amount_usd": 3.0
     },
     {
       "symbol": "GOF",
@@ -4239,12 +4214,12 @@
     {
       "symbol": "NVDY",
       "date": "2023-12-07",
-      "amount_usd": 0.5071
+      "amount_usd": 0.507
     },
     {
       "symbol": "GOOY",
       "date": "2023-12-07",
-      "amount_usd": 0.3739
+      "amount_usd": 0.374
     },
     {
       "symbol": "SCHD",
@@ -4254,7 +4229,7 @@
     {
       "symbol": "IWMY",
       "date": "2023-12-01",
-      "amount_usd": 1.25
+      "amount_usd": 3.75
     },
     {
       "symbol": "GOF",
@@ -4274,7 +4249,7 @@
     {
       "symbol": "GOOY",
       "date": "2023-11-08",
-      "amount_usd": 0.3905
+      "amount_usd": 0.391
     },
     {
       "symbol": "TBB",
@@ -4294,12 +4269,12 @@
     {
       "symbol": "NVDY",
       "date": "2023-10-06",
-      "amount_usd": 0.6771
+      "amount_usd": 0.677
     },
     {
       "symbol": "GOOY",
       "date": "2023-10-06",
-      "amount_usd": 0.3898
+      "amount_usd": 0.39
     },
     {
       "symbol": "SCHD",
@@ -4319,12 +4294,12 @@
     {
       "symbol": "NVDY",
       "date": "2023-09-08",
-      "amount_usd": 0.9297
+      "amount_usd": 0.93
     },
     {
       "symbol": "GOOY",
       "date": "2023-09-08",
-      "amount_usd": 0.2914
+      "amount_usd": 0.291
     },
     {
       "symbol": "GOF",
@@ -4339,7 +4314,7 @@
     {
       "symbol": "NVDY",
       "date": "2023-08-04",
-      "amount_usd": 0.8136
+      "amount_usd": 0.814
     },
     {
       "symbol": "TBB",
@@ -4359,7 +4334,7 @@
     {
       "symbol": "NVDY",
       "date": "2023-07-07",
-      "amount_usd": 0.9574
+      "amount_usd": 0.957
     },
     {
       "symbol": "SCHD",
@@ -4379,7 +4354,7 @@
     {
       "symbol": "NVDY",
       "date": "2023-06-07",
-      "amount_usd": 0.7463
+      "amount_usd": 0.746
     },
     {
       "symbol": "GOF",
