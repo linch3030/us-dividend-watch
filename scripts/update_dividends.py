@@ -9,10 +9,17 @@ import re
 import time
 from datetime import date, datetime, timezone
 from html.parser import HTMLParser
+from http.cookiejar import CookieJar
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlencode
-from urllib.request import Request, urlopen
+from urllib.parse import urlencode, urljoin
+from urllib.request import (
+    HTTPCookieProcessor,
+    OpenerDirector,
+    Request,
+    build_opener,
+    urlopen,
+)
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -56,15 +63,35 @@ OFFICIAL_DIVIDEND_SOURCES = {
         "total distribution",
     ),
 }
+ROUNDHILL_DISTRIBUTION_SOURCES = {
+    "QDTE": "https://www.roundhillinvestments.com/etf/qdte/",
+}
 TIMEOUT_SECONDS = 20
 MAX_ATTEMPTS = 3
 
 
-def fetch_url(url: str, symbol: str, source: str, user_agent: str) -> bytes:
-    request = Request(url, headers={"User-Agent": user_agent})
+def fetch_url(
+    url: str,
+    symbol: str,
+    source: str,
+    user_agent: str,
+    *,
+    data: bytes | None = None,
+    headers: dict[str, str] | None = None,
+    opener: OpenerDirector | None = None,
+) -> bytes:
+    request_headers = {"User-Agent": user_agent}
+    if headers:
+        request_headers.update(headers)
+    request = Request(url, data=data, headers=request_headers)
     for attempt in range(1, MAX_ATTEMPTS + 1):
         try:
-            with urlopen(request, timeout=TIMEOUT_SECONDS) as response:
+            response_context = (
+                urlopen(request, timeout=TIMEOUT_SECONDS)
+                if opener is None
+                else opener.open(request, timeout=TIMEOUT_SECONDS)
+            )
+            with response_context as response:
                 return response.read()
         except HTTPError as error:
             retryable = error.code == 429 or 500 <= error.code < 600
@@ -181,7 +208,13 @@ def parse_official_dividends(
 
 
 def parse_provider_date(value: str) -> date:
-    for date_format in ("%m/%d/%Y", "%b %d, %Y", "%B %d, %Y"):
+    for date_format in (
+        "%m/%d/%Y",
+        "%b %d, %Y",
+        "%B %d, %Y",
+        "%Y-%m-%d %H:%M:%S",
+        "%Y-%m-%d",
+    ):
         try:
             return datetime.strptime(value.strip(), date_format).date()
         except ValueError:
@@ -194,12 +227,129 @@ def fetch_official_dividends(
     cutoff: date,
     today: date,
 ) -> tuple[list[dict[str, object]], str]:
+    if symbol in ROUNDHILL_DISTRIBUTION_SOURCES:
+        return fetch_roundhill_dividends(symbol, cutoff, today)
+
     provider, url, amount_header = OFFICIAL_DIVIDEND_SOURCES[symbol]
     html = fetch_url(url, symbol, provider, "Mozilla/5.0").decode("utf-8", "replace")
     rows = parse_official_dividends(
         html, symbol, provider, amount_header, cutoff, today
     )
     return rows, f"{provider} official website"
+
+
+def parse_roundhill_dividends(
+    payload: object,
+    symbol: str,
+    cutoff: date,
+    today: date,
+) -> list[dict[str, object]]:
+    if not isinstance(payload, list):
+        raise RuntimeError(
+            f"{symbol}: Roundhill returned an invalid distribution payload"
+        )
+
+    rows: list[dict[str, object]] = []
+    for record in payload:
+        if not isinstance(record, list) or len(record) < 5:
+            raise RuntimeError(
+                f"{symbol}: Roundhill returned a malformed distribution row"
+            )
+        if record[0] == "Declaration":
+            continue
+        if not isinstance(record[1], str):
+            raise RuntimeError(f"{symbol}: Roundhill returned an invalid ex-date")
+
+        try:
+            event_date = parse_provider_date(record[1])
+        except ValueError as error:
+            raise RuntimeError(
+                f"{symbol}: Roundhill returned an invalid ex-date"
+            ) from error
+        if not cutoff <= event_date <= today:
+            continue
+
+        amount_value = record[4]
+        if isinstance(amount_value, bool) or not isinstance(amount_value, (int, float, str)):
+            raise RuntimeError(
+                f"{symbol}: Roundhill returned an invalid distribution amount"
+            )
+        try:
+            amount = float(amount_value)
+        except (ValueError, OverflowError) as error:
+            raise RuntimeError(
+                f"{symbol}: Roundhill returned an invalid distribution amount"
+            ) from error
+        if not math.isfinite(amount) or amount <= 0:
+            raise RuntimeError(
+                f"{symbol}: Roundhill returned an invalid distribution amount"
+            )
+
+        rows.append(
+            {
+                "symbol": symbol,
+                "date": event_date.isoformat(),
+                "amount_usd": amount,
+            }
+        )
+
+    if not rows:
+        raise RuntimeError(f"{symbol}: Roundhill returned no valid distribution records")
+    return sorted(rows, key=lambda row: str(row["date"]))
+
+
+def fetch_roundhill_dividends(
+    symbol: str,
+    cutoff: date,
+    today: date,
+) -> tuple[list[dict[str, object]], str]:
+    page_url = ROUNDHILL_DISTRIBUTION_SOURCES[symbol]
+    server_url = urljoin(page_url, "../../assets/php/server.php")
+    distribution_url = urljoin(page_url, "../../assets/php/distribution-call.php")
+    opener = build_opener(HTTPCookieProcessor(CookieJar()))
+    user_agent = "Mozilla/5.0"
+
+    fetch_url(page_url, symbol, "Roundhill", user_agent, opener=opener)
+    token = fetch_url(
+        server_url,
+        symbol,
+        "Roundhill token endpoint",
+        user_agent,
+        headers={"Referer": page_url},
+        opener=opener,
+    ).decode("utf-8", "replace").strip()
+    if not token:
+        raise RuntimeError(f"{symbol}: Roundhill returned an empty request token")
+
+    request_data = urlencode(
+        {
+            "upperetf": symbol,
+            "loweretf": f"{symbol.lower()}/",
+            "token": token,
+            "is_ajax": "1",
+        }
+    ).encode("utf-8")
+    response = fetch_url(
+        distribution_url,
+        symbol,
+        "Roundhill distribution endpoint",
+        user_agent,
+        data=request_data,
+        headers={
+            "Accept": "*/*",
+            "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+            "Origin": "https://www.roundhillinvestments.com",
+            "Referer": page_url,
+            "X-Requested-With": "XMLHttpRequest",
+        },
+        opener=opener,
+    )
+    try:
+        payload = json.loads(response.decode("utf-8"))
+    except (UnicodeDecodeError, json.JSONDecodeError) as error:
+        raise RuntimeError(f"{symbol}: Roundhill returned invalid JSON") from error
+    rows = parse_roundhill_dividends(payload, symbol, cutoff, today)
+    return rows, "Roundhill official website"
 
 
 def fetch_symbol_data(symbol: str, cutoff: date) -> tuple[list[dict[str, object]], float | None]:
@@ -296,7 +446,10 @@ def main() -> None:
             time.sleep(1)
         rows, price = fetch_symbol_data(symbol, cutoff)
         dividend_sources[symbol] = YAHOO_SOURCE
-        if symbol in OFFICIAL_DIVIDEND_SOURCES:
+        if (
+            symbol in OFFICIAL_DIVIDEND_SOURCES
+            or symbol in ROUNDHILL_DISTRIBUTION_SOURCES
+        ):
             try:
                 official_rows, source = fetch_official_dividends(symbol, cutoff, today)
             except (RuntimeError, ValueError) as error:
