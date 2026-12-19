@@ -57,6 +57,8 @@ jobs:
           ref: ${{ github.ref_name }}
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Prepare website files
         run: |
           mkdir -p site/data
