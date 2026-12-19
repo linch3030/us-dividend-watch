@@ -21,19 +21,8 @@ TIMEOUT_SECONDS = 20
 MAX_ATTEMPTS = 3
 
 
-def subtract_three_months(value: date) -> date:
-    month_index = value.year * 12 + value.month - 1 - 3
-    year, month_index = divmod(month_index, 12)
-    month = month_index + 1
-    last_day = (
-        date(year + (month == 12), 1 if month == 12 else month + 1, 1)
-        - date.resolution
-    ).day
-    return date(year, month, min(value.day, last_day))
-
-
-def fetch_symbol_dividends(symbol: str, cutoff: date) -> list[dict[str, object]]:
-    query = urlencode({"range": "3mo", "interval": "1d", "events": "div"})
+def fetch_symbol_data(symbol: str, cutoff: date) -> tuple[list[dict[str, object]], float | None]:
+    query = urlencode({"range": "5y", "interval": "1d", "events": "div"})
     url = f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?{query}"
     request = Request(url, headers={"User-Agent": "dividend-watch/1.0"})
     response_data: dict[str, object] | None = None
@@ -69,6 +58,14 @@ def fetch_symbol_dividends(symbol: str, cutoff: date) -> list[dict[str, object]]
     if not isinstance(result, dict):
         raise RuntimeError(f"{symbol}: invalid chart result")
 
+    price: float | None = None
+    meta = result.get("meta")
+    if isinstance(meta, dict):
+        try:
+            price = float(meta["regularMarketPrice"])
+        except (KeyError, TypeError, ValueError, OverflowError):
+            price = None
+
     events = result.get("events") or {}
     if not isinstance(events, dict):
         raise RuntimeError(f"{symbol}: invalid dividend event data")
@@ -97,7 +94,7 @@ def fetch_symbol_dividends(symbol: str, cutoff: date) -> list[dict[str, object]]
                 }
             )
 
-    return sorted(rows, key=lambda row: (str(row["date"]), str(row["symbol"])))
+    return sorted(rows, key=lambda row: (str(row["date"]), str(row["symbol"]))), price
 
 
 def load_symbols() -> list[str]:
@@ -125,21 +122,25 @@ def load_symbols() -> list[str]:
 def main() -> None:
     symbols = load_symbols()
     today = datetime.now(ZoneInfo("America/New_York")).date()
-    cutoff = subtract_three_months(today)
+    cutoff = date(today.year - 5, today.month, today.day)
     all_dividends: list[dict[str, object]] = []
+    prices: dict[str, float] = {}
 
     for index, symbol in enumerate(symbols):
         if index:
             time.sleep(1)
-        rows = fetch_symbol_dividends(symbol, cutoff)
+        rows, price = fetch_symbol_data(symbol, cutoff)
         all_dividends.extend(rows)
-        print(f"{symbol}: {len(rows)} dividend record(s) in the last three months")
+        if price is not None:
+            prices[symbol] = price
+        print(f"{symbol}: {len(rows)} dividend record(s) in the last five years")
 
     payload = {
         "updated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "source": SOURCE,
-        "range": "latest 3 months",
+        "range": "latest 5 years",
         "symbols": symbols,
+        "prices": prices,
         "dividends": sorted(
             all_dividends, key=lambda row: (str(row["date"]), str(row["symbol"])), reverse=True
         ),

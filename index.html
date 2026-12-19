@@ -154,9 +154,9 @@
         <div class="stat-note">支美股標的</div>
       </article>
       <article class="stat">
-        <div class="stat-label">近三個月配息紀錄</div>
-        <div class="stat-value" id="stat-records">0</div>
-        <div class="stat-note">筆 · 每筆以每股金額記錄</div>
+        <div class="stat-label">本月配息合計</div>
+        <div class="stat-value" id="stat-records">$0.0000</div>
+        <div class="stat-note">美元 · 每股配息合計</div>
       </article>
       <article class="stat">
         <div class="stat-label">資料狀態</div>
@@ -169,12 +169,10 @@
       <div class="panel-head">
         <div>
           <h2 id="watchlist-title">我的自選股</h2>
-          <p>僅顯示最近三個月的配息資料。手動新增／移除只影響目前瀏覽器；自動更新清單請編輯 data/watchlist.json。</p>
+          <p>顯示股價、本月配息合計與近4次配息資料。自動更新清單請編輯 data/watchlist.json。</p>
         </div>
         <div class="actions">
           <button class="button" id="refresh-button" type="button">↻ 重新載入</button>
-          <button class="button" id="add-record-button" type="button">＋ 記錄配息</button>
-          <button class="button primary" id="add-symbol-button" type="button">＋ 新增股票</button>
         </div>
       </div>
       <div class="table-wrap">
@@ -182,12 +180,12 @@
           <thead>
             <tr>
               <th scope="col">代號</th>
-              <th scope="col">近三個月配息次數</th>
-              <th scope="col">近三個月每股合計</th>
-              <th scope="col">最近配息日</th>
+              <th scope="col">股價</th>
+              <th scope="col">本月配息次數</th>
+              <th scope="col">本月配息合計</th>
+              <th scope="col">近4次配息日與金額</th>
               <th scope="col">參考網站</th>
               <th scope="col">資料狀態</th>
-              <th scope="col">管理</th>
             </tr>
           </thead>
           <tbody id="watchlist"></tbody>
@@ -203,52 +201,10 @@
     </div>
   </main>
 
-  <dialog id="symbol-dialog">
-    <form class="dialog-body" id="symbol-form">
-      <div class="dialog-head" style="margin:-19px -20px 1px">
-        <h2>新增自選股票</h2>
-        <button class="button subtle" type="button" data-close aria-label="關閉">✕</button>
-      </div>
-      <label>美股代號
-        <input id="symbol-input" name="symbol" maxlength="12" placeholder="例如：SCHD" autocomplete="off" required>
-      </label>
-      <p class="help">代號會以大寫儲存在目前瀏覽器。要讓雲端排程也抓取此代號，請另外加入 repo 的 data/watchlist.json。</p>
-      <div class="form-actions">
-        <button class="button" type="button" data-close>取消</button>
-        <button class="button primary" type="submit">加入清單</button>
-      </div>
-    </form>
-  </dialog>
-
-  <dialog id="dividend-dialog">
-    <form class="dialog-body" id="dividend-form">
-      <div class="dialog-head" style="margin:-19px -20px 1px">
-        <h2>新增配息紀錄</h2>
-        <button class="button subtle" type="button" data-close aria-label="關閉">✕</button>
-      </div>
-      <label>股票代號
-        <input id="dividend-symbol" name="symbol" list="symbol-options" placeholder="例如：SCHD" autocomplete="off" required>
-        <datalist id="symbol-options"></datalist>
-      </label>
-      <label>配息日
-        <input id="dividend-date" name="date" type="date" required>
-      </label>
-      <label>每股配息（美元）
-        <input name="amount" type="number" min="0.0001" step="0.0001" placeholder="例如：0.2500" required>
-      </label>
-      <p class="help">只接受最近三個月內的日期；手動紀錄只儲存在目前瀏覽器，不會覆蓋雲端資料。</p>
-      <div class="form-actions">
-        <button class="button" type="button" data-close>取消</button>
-        <button class="button primary" type="submit">儲存紀錄</button>
-      </div>
-    </form>
-  </dialog>
-
   <script>
     (() => {
       "use strict";
 
-      const STORAGE_KEY = "dividend-watch-v2";
       const DEFAULT_SYMBOLS = ["GOOY", "NVDY", "YQQQ", "USOY", "QDTE", "YMAX", "IWMY", "TBB", "PFF", "SCHD"];
       const REFERENCE_SOURCES = {
         GOOY: ["YieldMax", "https://yieldmaxetfs.com/our-etfs/gooy/"],
@@ -262,79 +218,28 @@
         PFF: ["iShares", "https://www.ishares.com/us/products/239826/ishares-preferred-and-income-securities-etf"],
         SCHD: ["Schwab", "https://www.schwabassetmanagement.com/products/schd"]
       };
-      const cutoffDate = () => {
-        const date = new Date();
-        date.setMonth(date.getMonth() - 3);
-        return date;
-      };
-
-      function loadState() {
-        try {
-          const stored = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
-          if (stored && typeof stored === "object") {
-            const manualRecords = Array.isArray(stored.dividends) ? stored.dividends.filter(item =>
-              item && typeof item.symbol === "string" && /^\d{4}-\d{2}-\d{2}$/.test(item.date) &&
-              Number.isFinite(Number(item.amount)) && new Date(item.date + "T00:00:00") >= cutoffDate()
-            ) : [];
-            if (Array.isArray(stored.symbols)) {
-              return {
-                addedSymbols: stored.symbols.filter(value => typeof value === "string" && !DEFAULT_SYMBOLS.includes(value.toUpperCase())).map(value => value.toUpperCase()),
-                removedSymbols: DEFAULT_SYMBOLS.filter(symbol => !stored.symbols.map(value => String(value).toUpperCase()).includes(symbol)),
-                dividends: manualRecords
-              };
-            }
-            return {
-              addedSymbols: Array.isArray(stored.addedSymbols) ? stored.addedSymbols.filter(value => typeof value === "string").map(value => value.toUpperCase()) : [],
-              removedSymbols: Array.isArray(stored.removedSymbols) ? stored.removedSymbols.filter(value => typeof value === "string").map(value => value.toUpperCase()) : [],
-              dividends: manualRecords
-            };
-          }
-        } catch (error) {
-          console.error("無法讀取本機自選資料：", error);
-          alert("讀取本機資料失敗，請檢查瀏覽器儲存空間設定。");
-        }
-        return { addedSymbols: [], removedSymbols: [], dividends: [] };
-      }
-
-      let state = loadState();
       let cloudSymbols = [...DEFAULT_SYMBOLS];
       let cloudDividends = [];
+      let cloudPrices = {};
       let cloudUpdatedAt = null;
       const watchlist = document.getElementById("watchlist");
 
       function currentSymbols() {
-        return [...new Set([...cloudSymbols, ...state.addedSymbols])]
-          .filter(symbol => !state.removedSymbols.includes(symbol));
-      }
-
-      function saveState() {
-        try {
-          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-        } catch (error) {
-          console.error("無法儲存本機自選資料：", error);
-          alert("儲存失敗，請檢查瀏覽器儲存空間是否已滿。");
-        }
+        return [...new Set(cloudSymbols)];
       }
 
       function formatMoney(value) {
         return new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 4, maximumFractionDigits: 6 }).format(value);
       }
 
-      function recentItems() {
-        const threeMonthsAgo = cutoffDate();
-        const cloudItems = cloudDividends
-          .filter(item => item && /^\d{4}-\d{2}-\d{2}$/.test(item.date) && new Date(item.date + "T00:00:00") >= threeMonthsAgo)
-          .map(item => ({ symbol: item.symbol, date: item.date, amount: Number(item.amount_usd), source: "雲端" }));
-        const manualItems = state.dividends
-          .filter(item => new Date(item.date + "T00:00:00") >= threeMonthsAgo)
-          .map(item => ({ ...item, source: "手動" }));
-        const unique = new Map();
-        for (const item of [...cloudItems, ...manualItems]) {
-          if (!Number.isFinite(item.amount) || item.amount <= 0) continue;
-          const key = `${item.symbol}|${item.date}|${item.amount}`;
-          if (!unique.has(key)) unique.set(key, item);
-        }
-        return [...unique.values()];
+      function taiwanMonthPrefix() {
+        const parts = new Intl.DateTimeFormat("en-CA", {
+          timeZone: "Asia/Taipei",
+          year: "numeric",
+          month: "2-digit"
+        }).formatToParts(new Date());
+        const values = Object.fromEntries(parts.map(part => [part.type, part.value]));
+        return `${values.year}-${values.month}`;
       }
 
       function setSyncStatus(title, description, status) {
@@ -345,21 +250,24 @@
 
       function render() {
         const symbols = currentSymbols();
-        const recentDividends = recentItems();
-        document.getElementById("stat-symbols").textContent = symbols.length;
-        document.getElementById("stat-records").textContent = recentDividends.length;
-        document.getElementById("symbol-options").replaceChildren(
-          ...symbols.map(symbol => {
-            const option = document.createElement("option");
-            option.value = symbol;
-            return option;
-          })
+        const monthPrefix = taiwanMonthPrefix();
+        const monthItems = cloudDividends.filter(item =>
+          item && typeof item.symbol === "string" && item.date.startsWith(monthPrefix)
         );
+        document.getElementById("stat-symbols").textContent = symbols.length;
+        const monthlyTotal = monthItems.reduce((sum, item) => sum + Number(item.amount_usd), 0);
+        document.getElementById("stat-records").textContent = monthItems.length
+          ? formatMoney(monthlyTotal)
+          : "$0.0000";
         watchlist.replaceChildren();
 
         for (const symbol of symbols) {
-          const items = recentDividends.filter(item => item.symbol === symbol).sort((a, b) => b.date.localeCompare(a.date));
-          const total = items.reduce((sum, item) => sum + Number(item.amount), 0);
+          const allItems = cloudDividends
+            .filter(item => item.symbol === symbol)
+            .sort((a, b) => b.date.localeCompare(a.date));
+          const monthItemsForSymbol = allItems.filter(item => item.date.startsWith(monthPrefix));
+          const monthTotal = monthItemsForSymbol.reduce((sum, item) => sum + Number(item.amount_usd), 0);
+          const latestItems = allItems.slice(0, 4);
           const row = document.createElement("tr");
           const symbolCell = document.createElement("td");
           const ticker = document.createElement("div");
@@ -371,19 +279,31 @@
           symbolCell.append(ticker, tickerNote);
           row.append(symbolCell);
 
+          const priceCell = document.createElement("td");
+          priceCell.className = "amount";
+          const price = Number(cloudPrices[symbol]);
+          priceCell.textContent = Number.isFinite(price) && price > 0 ? formatMoney(price) : "—";
+          row.append(priceCell);
+
           const countCell = document.createElement("td");
           countCell.className = "amount";
-          countCell.textContent = items.length ? `${items.length} 筆` : "—";
+          countCell.textContent = monthItemsForSymbol.length ? `${monthItemsForSymbol.length} 筆` : "—";
           row.append(countCell);
 
           const totalCell = document.createElement("td");
           totalCell.className = "amount";
-          totalCell.textContent = items.length ? formatMoney(total) : "—";
+          totalCell.textContent = monthItemsForSymbol.length ? formatMoney(monthTotal) : "—";
           row.append(totalCell);
 
-          const dateCell = document.createElement("td");
-          dateCell.textContent = items.length ? items[0].date : "—";
-          row.append(dateCell);
+          const historyCell = document.createElement("td");
+          if (latestItems.length) {
+            historyCell.innerHTML = latestItems.map(item =>
+              `<div>${item.date} · ${formatMoney(Number(item.amount_usd))}</div>`
+            ).join("");
+          } else {
+            historyCell.textContent = "—";
+          }
+          row.append(historyCell);
 
           const sourceCell = document.createElement("td");
           const [sourceName, sourceUrl] = REFERENCE_SOURCES[symbol] || ["富途牛牛", `https://www.futunn.com/stock/${symbol}-US`];
@@ -397,35 +317,16 @@
 
           const statusCell = document.createElement("td");
           const status = document.createElement("span");
-          status.className = `pill ${items.length ? "has-data" : ""}`;
-          const hasCloudData = cloudDividends.some(item => item.symbol === symbol);
-          status.textContent = hasCloudData ? "雲端資料" : (items.length ? "手動紀錄" : (cloudSymbols.includes(symbol) ? "尚無紀錄" : "未排入更新"));
+          status.className = `pill ${allItems.length ? "has-data" : ""}`;
+          status.textContent = allItems.length ? "雲端資料" : "尚無紀錄";
           statusCell.append(status);
           row.append(statusCell);
-
-          const manageCell = document.createElement("td");
-          const actions = document.createElement("div");
-          actions.className = "row-actions";
-          const recordButton = document.createElement("button");
-          recordButton.className = "button subtle";
-          recordButton.type = "button";
-          recordButton.dataset.record = symbol;
-          recordButton.textContent = "記錄";
-          const removeButton = document.createElement("button");
-          removeButton.className = "button subtle danger";
-          removeButton.type = "button";
-          removeButton.dataset.remove = symbol;
-          removeButton.setAttribute("aria-label", `移除 ${symbol}`);
-          removeButton.textContent = "移除";
-          actions.append(recordButton, removeButton);
-          manageCell.append(actions);
-          row.append(manageCell);
           watchlist.append(row);
         }
 
         if (symbols.length === 0) {
           const row = document.createElement("tr");
-          row.innerHTML = '<td class="empty" colspan="7">清單目前沒有標的，按「新增股票」開始建立自選清單。</td>';
+          row.innerHTML = '<td class="empty" colspan="6">清單目前沒有標的。</td>';
           watchlist.append(row);
         }
 
@@ -437,83 +338,7 @@
           : "雲端配息資料尚未載入";
       }
 
-      const symbolDialog = document.getElementById("symbol-dialog");
-      const dividendDialog = document.getElementById("dividend-dialog");
       document.getElementById("refresh-button").addEventListener("click", () => loadCloudData(true));
-      document.getElementById("add-symbol-button").addEventListener("click", () => {
-        document.getElementById("symbol-form").reset();
-        symbolDialog.showModal();
-        document.getElementById("symbol-input").focus();
-      });
-      document.getElementById("add-record-button").addEventListener("click", () => {
-        document.getElementById("dividend-form").reset();
-        dividendDialog.showModal();
-      });
-      document.querySelectorAll("[data-close]").forEach(button => button.addEventListener("click", () => button.closest("dialog").close()));
-
-      document.getElementById("symbol-form").addEventListener("submit", event => {
-        event.preventDefault();
-        const input = document.getElementById("symbol-input");
-        const symbol = input.value.trim().toUpperCase();
-        if (!/^[A-Z][A-Z0-9.-]{0,11}$/.test(symbol)) {
-          alert("請輸入有效的美股代號（英文字母、數字、句點或連字號）。");
-          return;
-        }
-        if (currentSymbols().includes(symbol)) {
-          alert(symbol + " 已在自選清單中。");
-          return;
-        }
-        state.addedSymbols.push(symbol);
-        state.removedSymbols = state.removedSymbols.filter(item => item !== symbol);
-        saveState();
-        render();
-        symbolDialog.close();
-      });
-
-      document.getElementById("dividend-form").addEventListener("submit", event => {
-        event.preventDefault();
-        const formData = new FormData(event.currentTarget);
-        const symbol = String(formData.get("symbol")).trim().toUpperCase();
-        const date = String(formData.get("date"));
-        const amount = Number(formData.get("amount"));
-        if (!currentSymbols().includes(symbol)) {
-          alert("請先將 " + symbol + " 加入自選清單。");
-          return;
-        }
-        if (!date || new Date(date + "T00:00:00") < cutoffDate() || new Date(date + "T00:00:00") > new Date()) {
-          alert("配息日需在今天以前的最近三個月內。");
-          return;
-        }
-        if (!Number.isFinite(amount) || amount <= 0) {
-          alert("請輸入大於 0 的每股配息金額。");
-          return;
-        }
-        state.dividends.push({ symbol, date, amount });
-        saveState();
-        render();
-        dividendDialog.close();
-      });
-
-      watchlist.addEventListener("click", event => {
-        const recordButton = event.target.closest("[data-record]");
-        const removeButton = event.target.closest("[data-remove]");
-        if (recordButton) {
-          document.getElementById("dividend-form").reset();
-          document.getElementById("dividend-symbol").value = recordButton.dataset.record;
-          dividendDialog.showModal();
-          return;
-        }
-        if (removeButton) {
-          const symbol = removeButton.dataset.remove;
-          if (confirm("移除 " + symbol + " 及其本機配息紀錄？")) {
-            state.addedSymbols = state.addedSymbols.filter(item => item !== symbol);
-            if (cloudSymbols.includes(symbol)) state.removedSymbols.push(symbol);
-            state.dividends = state.dividends.filter(item => item.symbol !== symbol);
-            saveState();
-            render();
-          }
-        }
-      });
 
       function updateClock() {
         document.getElementById("local-time").textContent = new Intl.DateTimeFormat("zh-TW", {
@@ -524,7 +349,7 @@
       async function loadCloudData(showSuccess = false) {
         const refreshButton = document.getElementById("refresh-button");
         refreshButton.disabled = true;
-        setSyncStatus("正在讀取雲端資料", "正在載入自選清單與最近三個月的配息紀錄。", "載入中");
+        setSyncStatus("正在讀取雲端資料", "正在載入自選清單、股價與配息紀錄。", "載入中");
         try {
           const [watchlistResponse, dividendsResponse] = await Promise.all([
             fetch("data/watchlist.json", { cache: "no-store" }),
@@ -540,6 +365,9 @@
           cloudDividends = dividendsData.dividends.filter(item =>
             item && typeof item.symbol === "string" && /^\d{4}-\d{2}-\d{2}$/.test(item.date) && Number.isFinite(Number(item.amount_usd))
           );
+          cloudPrices = dividendsData.prices && typeof dividendsData.prices === "object"
+            ? dividendsData.prices
+            : {};
           cloudUpdatedAt = typeof dividendsData.updated_at === "string" ? dividendsData.updated_at : null;
           setSyncStatus(
             "資料已載入 · Yahoo Finance（非官方來源）",
