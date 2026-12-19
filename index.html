@@ -143,7 +143,7 @@
       <span class="icon" aria-hidden="true">ⓘ</span>
       <div>
         <strong id="sync-notice-title">資料來源與更新方式</strong>
-        <p id="sync-notice-text">排程由 GitHub Actions 執行，週二、週三、週五台灣時間 22:00 更新。使用 Yahoo Finance 公開 API（非官方）；GitHub 排程可能延遲。</p>
+        <p id="sync-notice-text">排程由 GitHub Actions 執行，週二、週三、週四、週五台灣時間 22:00 更新。使用 Yahoo Finance 公開 API（非官方）；GitHub 排程可能延遲。</p>
       </div>
     </aside>
 
@@ -371,7 +371,7 @@
           cloudUpdatedAt = typeof dividendsData.updated_at === "string" ? dividendsData.updated_at : null;
           setSyncStatus(
             "資料已載入 · Yahoo Finance（非官方來源）",
-            "雲端排程為週二、週三、週五台灣時間 22:00；GitHub Actions 可能延遲。每筆金額為每股美元配息。",
+            "雲端排程為週二、週三、週四、週五台灣時間 22:00；GitHub Actions 可能延遲。每筆金額為每股美元配息。",
             "已同步"
           );
           render();
