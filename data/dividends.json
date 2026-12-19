@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T11:52:03+00:00",
+  "updated_at": "2026-12-19T12:16:48+00:00",
   "source": "Yahoo Finance Chart API (unofficial)",
   "range": "latest 3 months",
   "symbols": [
@@ -12,13 +12,25 @@
     "IWMY",
     "TBB",
     "PFF",
-    "SCHD"
+    "SCHD",
+    "GOF",
+    "CLM"
   ],
   "dividends": [
     {
       "symbol": "PFF",
       "date": "2026-12-18",
       "amount_usd": 0.167
+    },
+    {
+      "symbol": "GOF",
+      "date": "2026-12-15",
+      "amount_usd": 0.182
+    },
+    {
+      "symbol": "CLM",
+      "date": "2026-12-15",
+      "amount_usd": 0.122
     },
     {
       "symbol": "YQQQ",
@@ -169,6 +181,16 @@
       "symbol": "YMAX",
       "date": "2026-11-18",
       "amount_usd": 0.039
+    },
+    {
+      "symbol": "GOF",
+      "date": "2026-11-13",
+      "amount_usd": 0.182
+    },
+    {
+      "symbol": "CLM",
+      "date": "2026-11-13",
+      "amount_usd": 0.122
     },
     {
       "symbol": "YQQQ",
@@ -354,6 +376,16 @@
       "symbol": "GOOY",
       "date": "2026-10-15",
       "amount_usd": 0.071
+    },
+    {
+      "symbol": "GOF",
+      "date": "2026-10-15",
+      "amount_usd": 0.182
+    },
+    {
+      "symbol": "CLM",
+      "date": "2026-10-15",
+      "amount_usd": 0.122
     },
     {
       "symbol": "YMAX",
