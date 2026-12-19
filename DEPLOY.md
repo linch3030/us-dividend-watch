@@ -7,8 +7,8 @@
 5. Run **Update dividends and publish site** once with **Run workflow**. The first run downloads recent dividend events and deploys the page.
 6. Open **Settings → Pages** to find the published URL.
 
-The workflow is scheduled for Tuesday, Wednesday, and Friday at 14:00 UTC (22:00 Taiwan time). GitHub may delay scheduled jobs. It updates `data/dividends.json` from Yahoo Finance's unofficial chart endpoint, keeps only the latest three months, and deploys the page. A failed data request fails the update job; the deploy job still publishes the last successful data.
+The workflow is scheduled for Tuesday, Wednesday, Thursday, and Friday at 14:00 UTC (22:00 Taiwan time). GitHub may delay scheduled jobs. It updates `data/dividends.json` with up to five years of dividend history and prices. Dividend data uses issuer pages for GOOY, NVDY, YMAX, YQQQ, USOY, IWMY, and PFF when available, with Yahoo Finance as the fallback; prices and other symbols use Yahoo Finance's unofficial chart endpoint. It then deploys the page. A failed data request fails the update job; the deploy job still publishes the last successful data.
 
 To add a ticker to the **automatic** watchlist, add its symbol to `data/watchlist.json` and push the change to `main`. The page's add/remove controls only change that browser's local list; they do not update the public repository. Dividend records entered manually are also local to that browser.
 
-This site is for organizing public information only, not investment advice. The Yahoo Finance endpoint is unofficial and may change or become unavailable.
+This site is for organizing public information only, not investment advice. Third-party sources and the Yahoo Finance endpoint may change or become unavailable.

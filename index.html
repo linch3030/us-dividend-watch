@@ -143,7 +143,7 @@
       <span class="icon" aria-hidden="true">ⓘ</span>
       <div>
         <strong id="sync-notice-title">資料來源與更新方式</strong>
-        <p id="sync-notice-text">排程由 GitHub Actions 執行，週二、週三、週四、週五台灣時間 22:00 更新。使用 Yahoo Finance 公開 API（非官方）；GitHub 排程可能延遲。</p>
+        <p id="sync-notice-text">排程由 GitHub Actions 執行，週二、週三、週四、週五台灣時間 22:00 更新。部分標的配息優先採用發行商官方資料，其他配息及股價使用 Yahoo Finance；GitHub 排程可能延遲。</p>
       </div>
     </aside>
 
@@ -196,7 +196,7 @@
     <div class="footer">
       <span id="updated-label">資料載入中…</span>
       <nav class="sources" aria-label="參考資料來源">
-        <span>資料來源：Yahoo Finance Chart API（非官方） · 參考網站依標的列示</span>
+        <span>配息：部分標的採發行商官方資料，其餘使用 Yahoo Finance；股價使用 Yahoo Finance（非官方）</span>
       </nav>
     </div>
   </main>
@@ -209,11 +209,11 @@
       const REFERENCE_SOURCES = {
         GOOY: ["YieldMax", "https://yieldmaxetfs.com/our-etfs/gooy/"],
         NVDY: ["YieldMax", "https://yieldmaxetfs.com/our-etfs/nvdy/"],
-        YQQQ: ["Defiance", "https://www.defianceetfs.com/"],
-        USOY: ["YieldMax", "https://yieldmaxetfs.com/our-etfs/usoy/"],
+        YQQQ: ["YieldMax", "https://yieldmaxetfs.com/our-etfs/yqqq/"],
+        USOY: ["Defiance", "https://www.defianceetfs.com/usoy/"],
         QDTE: ["Roundhill", "https://www.roundhillinvestments.com/etf/qdte/"],
         YMAX: ["YieldMax", "https://yieldmaxetfs.com/our-etfs/ymax/"],
-        IWMY: ["YieldMax", "https://yieldmaxetfs.com/our-etfs/iwmy/"],
+        IWMY: ["Defiance", "https://www.defianceetfs.com/iwmy/"],
         TBB: ["富途牛牛", "https://www.futunn.com/stock/TBB-US"],
         PFF: ["iShares", "https://www.ishares.com/us/products/239826/ishares-preferred-and-income-securities-etf"],
         SCHD: ["Schwab", "https://www.schwabassetmanagement.com/products/schd"]
@@ -370,8 +370,8 @@
             : {};
           cloudUpdatedAt = typeof dividendsData.updated_at === "string" ? dividendsData.updated_at : null;
           setSyncStatus(
-            "資料已載入 · Yahoo Finance（非官方來源）",
-            "雲端排程為週二、週三、週四、週五台灣時間 22:00；GitHub Actions 可能延遲。每筆金額為每股美元配息。",
+            "資料已載入 · 配息來源依標的",
+            "雲端排程為週二、週三、週四、週五台灣時間 22:00；部分標的配息採用發行商官方資料，其他配息及股價使用 Yahoo Finance（非官方）。",
             "已同步"
           );
           render();
