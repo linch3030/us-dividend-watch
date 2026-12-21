@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:28:49+00:00",
+  "updated_at": "2026-12-21T14:36:48+00:00",
   "source": "Issuer dividend data where available; Yahoo Finance fallback and prices",
   "dividend_sources": {
     "GOOY": "Yahoo Finance Chart API (unofficial)",
@@ -32,18 +32,18 @@
     "CLM"
   ],
   "prices": {
-    "GOOY": 9.22,
-    "NVDY": 7.4,
-    "YQQQ": 9.2108,
-    "USOY": 6.205,
-    "QDTE": 25.98,
-    "YMAX": 6.2,
-    "IWMY": 15.19,
-    "TBB": 17.91,
-    "PFF": 27.37,
-    "SCHD": 34.19,
-    "GOF": 8.2,
-    "CLM": 5.27
+    "GOOY": 9.56,
+    "NVDY": 7.48,
+    "YQQQ": 9.15,
+    "USOY": 6.24,
+    "QDTE": 26.11,
+    "YMAX": 6.239,
+    "IWMY": 15.22,
+    "TBB": 17.9,
+    "PFF": 27.4,
+    "SCHD": 34.155,
+    "GOF": 8.18,
+    "CLM": 5.289
   },
   "dividends": [
     {
