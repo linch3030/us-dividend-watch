@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T23:41:34+00:00",
+  "updated_at": "2026-12-29T21:05:59+00:00",
   "source": "Issuer dividend data where available; Yahoo Finance fallback and prices",
   "dividend_sources": {
     "GOOY": "YieldMax official website",
@@ -32,20 +32,25 @@
     "CLM"
   ],
   "prices": {
-    "GOOY": 9.33,
-    "NVDY": 7.32,
-    "YQQQ": 9.175,
-    "USOY": 6.155,
-    "QDTE": 25.79,
-    "YMAX": 6.14,
-    "IWMY": 15.04,
-    "TBB": 18.0,
-    "PFF": 27.63,
-    "SCHD": 34.93,
-    "GOF": 8.17,
-    "CLM": 5.43
+    "GOOY": 9.21,
+    "NVDY": 7.245,
+    "YQQQ": 9.225,
+    "USOY": 6.075,
+    "QDTE": 24.14,
+    "YMAX": 6.185,
+    "IWMY": 15.03,
+    "TBB": 18.05,
+    "PFF": 27.47,
+    "SCHD": 34.965,
+    "GOF": 8.085,
+    "CLM": 5.41
   },
   "dividends": [
+    {
+      "symbol": "QDTE",
+      "date": "2026-12-29",
+      "amount_usd": 1.543736
+    },
     {
       "symbol": "YQQQ",
       "date": "2026-12-24",
